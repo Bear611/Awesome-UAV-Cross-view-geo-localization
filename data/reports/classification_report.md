@@ -1,29 +1,31 @@
 # UAV-CVGL Classification Report
 
-Generated at: `2026-07-14T15:29:43`
+Generated at: `2026-11-30T11:25:37`
 
 ## Main Summary
 
 | Bucket | Count |
 |---|---:|
-| Algorithm Papers | 1 |
-| Survey Papers | 0 |
-| Unrelated Papers | 2 |
+| Algorithm Papers | 34 |
+| Survey Papers | 1 |
+| Unrelated Papers | 317 |
 | Error Papers | 0 |
-| Raw Papers | 29 |
+| Raw Papers | 0 |
 
 ## Category Counts
 
 | Category | Count |
 |---|---:|
-| retrieval | 1 |
-| unclassified | 29 |
-| unrelated | 2 |
+| fine_pose_localization | 11 |
+| navigation_aided | 7 |
+| retrieval | 24 |
+| survey | 3 |
+| unified_global_to_local | 1 |
+| unrelated | 306 |
 
 ## Status Counts
 
 | Status | Count |
 |---|---:|
-| parsed | 1 |
-| raw | 29 |
-| rejected | 2 |
+| parsed | 35 |
+| rejected | 317 |

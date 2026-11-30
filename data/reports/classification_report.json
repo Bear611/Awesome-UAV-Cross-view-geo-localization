@@ -1,20 +1,22 @@
 {
-  "generated_at": "2026-07-14T15:29:43",
+  "generated_at": "2026-11-30T11:25:37",
   "classification_summary": {
-    "algorithm_papers": 1,
-    "survey_papers": 0,
-    "unrelated_papers": 2,
+    "algorithm_papers": 34,
+    "survey_papers": 1,
+    "unrelated_papers": 317,
     "error_papers": 0,
-    "raw_papers": 29
+    "raw_papers": 0
   },
   "category_counts": {
-    "retrieval": 1,
-    "unrelated": 2,
-    "unclassified": 29
+    "unrelated": 306,
+    "retrieval": 24,
+    "survey": 3,
+    "fine_pose_localization": 11,
+    "navigation_aided": 7,
+    "unified_global_to_local": 1
   },
   "status_counts": {
-    "parsed": 1,
-    "rejected": 2,
-    "raw": 29
+    "rejected": 317,
+    "parsed": 35
   }
 }
