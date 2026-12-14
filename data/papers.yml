@@ -21804,3 +21804,2970 @@
     needs_review: true
   automation:
     last_processed_date: '2026-07-14'
+- id: 82dee6a25059
+  title: 'Weather4Geo: Language-Guided Weather–Content Disentangling for All-Weather Drone Visual Geo-Localization'
+  year: 2026
+  venue: International Journal of Computer Vision
+  authors:
+  - Hang Yu
+  - Jiahao Wen
+  - Junjie Zhu
+  - Zhedong Zheng
+  abstract: ''
+  publication_date: '2026-11-25'
+  urls:
+    paper: https://doi.org/10.1007/s11263-026-03064-y
+    pdf: ''
+    code: ''
+    project: ''
+  source:
+    semantic_scholar_id: ''
+    doi: 10.1007/s11263-026-03064-y
+    arxiv_id: ''
+    openalex_id: https://openalex.org/W7239898480
+  discovery:
+    found_date: '2026-12-14'
+    found_by:
+    - source: openalex
+      citation_of: University-1652
+      seed_title: 'University-1652: A Multi-view Multi-source Benchmark for Drone-based Geo-localization'
+    - source: openalex
+      citation_of: SUES-200
+      seed_title: 'SUES-200: A Multi-height Multi-scene Cross-view Image Benchmark Across Drone and Satellite'
+    - source: openalex
+      citation_of: UAV-VisLoc
+      seed_title: 'UAV-VisLoc: A Large-scale Dataset for UAV Visual Localization'
+    last_seen_date: '2026-12-14'
+  status: parsed
+  verified: false
+  classification:
+    is_cvgl: true
+    is_uav_related: true
+    main_category: retrieval
+    relevance_score: 0.85
+    tags:
+    - all-weather
+    - language-guided
+    - weather-content-disentangling
+    - drone
+    - cross-view
+    datasets: []
+    possible_leaderboard: false
+    reason: Title explicitly targets all-weather drone visual geo-localization with language-guided weather/content disentangling,
+      which is a UAV cross-view geo-localization retrieval problem; abstract is empty so datasets and benchmark status cannot
+      be confirmed.
+    needs_review: true
+    minimax_main_category: retrieval
+  summary:
+    summary_en: Weather4Geo addresses all-weather drone visual geo-localization, where cross-view matching between drone and
+      street-level satellite imagery is degraded by weather conditions such as rain, snow, fog, and night. The work frames
+      the task as a disentanglement problem, separating weather-related appearance factors from genuine scene content before
+      matching, and uses language guidance to provide explicit, human-readable weather/context descriptions that steer the
+      learned representation toward invariant scene structure. The proposed pipeline combines weather–content disentangling
+      with language-based conditioning so that the geo-localization descriptor remains robust across weather domains, rather
+      than relying on a single generic global descriptor. The abstract provided contains no explicit dataset names, no benchmark
+      protocol details, and no quantitative results, so the evaluation datasets, the exact modules beyond the weather–content
+      disentangling and language guidance components, and the reported accuracy gains cannot be stated with certainty. Consequently,
+      the summary emphasizes the problem formulation and the overall technical design only, and no leaderboard values are
+      extracted from the available evidence.
+    main_category: retrieval
+    category_confirmed: true
+    classification_reason: 'The title and abstract describe cross-view drone visual geo-localization under varying weather,
+      which is a matching/retrieval-style task: the system learns weather-invariant representations and language-guided descriptors
+      to retrieve the correct geo-location for a drone query image. No pose refinement, hierarchical global-to-local cascade,
+      navigation assistance, or survey contribution is indicated.'
+    benchmarks: []
+    main_modules:
+    - language-guided weather–content disentangling module
+    - weather-invariant visual feature representation for cross-view matching
+    - language-based conditioning/guidance mechanism
+    - cross-view image retrieval/matching for drone geo-localization
+    reported_results: []
+    leaderboard_metrics: []
+    table_evidence_notes: No abstract body text, full paper text, or table evidence was supplied. The available material (title
+      plus empty abstract field) contains no dataset names, metric definitions, numeric values, or result tables. Because
+      the paper's evaluation datasets and flagship-method results cannot be confirmed, no rows are included for the tracked
+      leaderboard datasets (University-1652, SUES-200, DenseUAV, UAV-VisLoc, UAV-GeoLoc, GTA-UAV, Game4Loc, World-UAV, Nardo-Air,
+      ALTO, UAV-R2P, UVL-R2P, Boson-nighttime, Thermal-UAV) or any new dataset. All-weather subset/corruption evaluations
+      and prompt or module variants would be excluded even if numbers were later provided.
+    code_url: null
+    needs_review: true
+  automation:
+    last_processed_date: '2026-12-14'
+- id: 62416367905a
+  title: 'TriBranch: Decorrelation-Aware Multicue Representation Learning for UAV-Satellite Cross-View Geolocalization in
+    Earth Observation'
+  year: 2026
+  venue: IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing
+  authors:
+  - Yongsheng Wang
+  - Wu Le
+  - Ming Zhe Lv
+  - Zhenhong Jia
+  - Jiajia Wang
+  - Gang Zhou
+  - Sensen Song
+  abstract: UAV–satellitecross-view geo-localization supports Earth observation applications, such as urban monitoring and
+    disaster response, by establishing spatial correspondences between low-altitude UAV observations and large-area satellite
+    remote sensing imagery. This linkage integrates fine-scale local visual cues with wide-area Earth observation data for
+    geographic target localization and remote sensing information retrieval. However, substantial viewpoint, scale, and field-of-view
+    differences between the two sensing platforms make it difficult to learn representations that are both globally discriminative
+    and locally informative. Existing methods often emphasize either global descriptors or explicit local-region correspondence,
+    which may overlook fine-grained geographic context or suffer from unreliable correspondence under complex cross-view variations.
+    To address these issues, TriBranch, a decorrelated multi-cue representation learning framework, is proposed for UAV–satellite
+    cross-view retrieval. Global semantic information, local discriminative cues, and spatial structures are jointly modeled
+    from shared DINOv2 ViT-B/14 token representations. Branch decorrelation regularization reduces inter-branch redundancy,
+    while parameter-free summation fusion constructs complementary retrieval descriptors without additional fusion parameters.
+    An optional sparse ternary quantization head further investigates storage-efficient descriptor representations. Experiments
+    on University-1652 and SUES-200 show stable bidirectional retrieval under viewpoint and altitude variations. On University-1652,
+    R@1/mAP values of 93.98%/94.99% and 95.44%/93.32% are achieved for drone-to-satellite and satellite-to-drone retrieval,
+    respectively. These results verify the effectiveness of the proposed representation learning strategy in associating low-altitude
+    UAV observations with satellite remote sensing imagery, facilitating cross-platform data integration in Earth observation
+    tasks.
+  publication_date: '2026-11-18'
+  urls:
+    paper: https://doi.org/10.1109/jstars.2026.3753437
+    pdf: ''
+    code: ''
+    project: ''
+  source:
+    semantic_scholar_id: ''
+    doi: 10.1109/jstars.2026.3753437
+    arxiv_id: ''
+    openalex_id: https://openalex.org/W7236315472
+  discovery:
+    found_date: '2026-12-14'
+    found_by:
+    - source: openalex
+      citation_of: University-1652
+      seed_title: 'University-1652: A Multi-view Multi-source Benchmark for Drone-based Geo-localization'
+    - source: openalex
+      citation_of: SUES-200
+      seed_title: 'SUES-200: A Multi-height Multi-scene Cross-view Image Benchmark Across Drone and Satellite'
+    last_seen_date: '2026-12-14'
+  status: parsed
+  verified: false
+  classification:
+    is_cvgl: true
+    is_uav_related: true
+    main_category: retrieval
+    relevance_score: 0.97
+    tags:
+    - uav-satellite
+    - cross-view-retrieval
+    - multi-branch
+    - decorrelation
+    - dinov2
+    - quantization
+    datasets:
+    - University-1652
+    - SUES-200
+    possible_leaderboard: true
+    reason: Proposes TriBranch, a multi-cue representation learning framework for UAV-satellite cross-view image retrieval,
+      evaluated on University-1652 and SUES-200 with R@1/mAP metrics; clearly a UAV cross-view geo-localization retrieval
+      paper.
+    needs_review: false
+    minimax_main_category: retrieval
+  summary:
+    summary_en: 'This paper addresses UAV–satellite cross-view geo-localization, where low-altitude drone images must retrieve
+      corresponding locations from satellite imagery despite differences in viewpoint, scale, altitude, occlusion, and field
+      of view. TriBranch uses a weight-shared DINOv2 ViT-B/14 encoder and organizes its token representations through three
+      modules: a global semantic branch for image-level context, a local discriminative branch for high-response regional
+      cues, and a spatial structural branch for scene-layout information. A branch-decorrelation regularizer reduces redundancy
+      among projected descriptors, while parameter-free element-wise summation produces the principal retrieval embedding.
+      An optional sparse ternary quantization head converts real-valued descriptors into compact {-1, 0, +1} codes while preserving
+      ranking information. Experiments use University-1652 for standard bidirectional UAV–satellite retrieval and SUES-200
+      for retrieval across four UAV altitudes. The complete method achieves 93.98% R@1 and 94.99% mAP for drone-to-satellite
+      retrieval and 95.44% R@1 and 93.32% mAP for satellite-to-drone retrieval on University-1652. Ablations show that the
+      three branches, decorrelation constraint, and summation fusion are complementary. Ternary-512 codes retain retrieval
+      performance close to the 512-dimensional float descriptor while using theoretically one-sixteenth of its storage.'
+    main_category: retrieval
+    category_confirmed: true
+    classification_reason: The paper explicitly formulates UAV–satellite geo-localization as bidirectional cross-view image
+      retrieval and evaluates ranked matching using R@1 and mAP on established retrieval benchmarks.
+    benchmarks:
+    - University-1652
+    - SUES-200
+    main_modules:
+    - Weight-shared DINOv2 ViT-B/14 visual encoder
+    - Global semantic branch
+    - Local discriminative branch
+    - Spatial structural branch
+    - Branch decorrelation regularization
+    - Parameter-free element-wise summation fusion
+    - Bidirectional cross-view contrastive retrieval loss
+    - Optional sparse ternary quantization head
+    - Ranking-distillation loss
+    - Quantization-consistency loss
+    - Cross-view code-consistency loss
+    - Balanced sparsity constraint
+    reported_results:
+    - 'University-1652: TriBranch obtains 93.98% R@1 and 94.99% mAP for UAV-to-satellite retrieval.'
+    - 'University-1652: TriBranch obtains 95.44% R@1 and 93.32% mAP for satellite-to-UAV retrieval.'
+    - 'SUES-200: UAV-to-satellite R@1/mAP are 89.95%/93.94%, 92.20%/95.45%, 93.55%/96.33%, and 94.55%/97.17% at 150 m, 200
+      m, 250 m, and 300 m, respectively.'
+    - 'SUES-200: satellite-to-UAV R@1/mAP are 97.50%/90.97%, 97.50%/92.55%, 95.00%/94.26%, and 97.50%/95.66% at 150 m, 200
+      m, 250 m, and 300 m, respectively.'
+    - 'University-1652 compact-code results: 512-dimensional ternary codes obtain 92.76% R@1 and 94.04% mAP for UAV-to-satellite
+      retrieval and 95.29% R@1 and 92.79% mAP for satellite-to-UAV retrieval.'
+    - The 512-dimensional ternary code theoretically requires 128 bytes per descriptor, compared with 2048 bytes for the 512-dimensional
+      Float32 descriptor.
+    leaderboard_metrics:
+    - dataset: University-1652
+      task: UAV-to-satellite cross-view retrieval
+      split: Official test split
+      metric: R@1
+      method: TriBranch
+      value: 93.98
+      source: Table I
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Flagship method result using the real-valued descriptor; reported as a percentage.
+    - dataset: University-1652
+      task: UAV-to-satellite cross-view retrieval
+      split: Official test split
+      metric: mAP
+      method: TriBranch
+      value: 94.99
+      source: Table I
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Flagship method result using the real-valued descriptor; reported as a percentage.
+    - dataset: University-1652
+      task: Satellite-to-UAV cross-view retrieval
+      split: Official test split
+      metric: R@1
+      method: TriBranch
+      value: 95.44
+      source: Table I
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Flagship method result using the real-valued descriptor; reported as a percentage.
+    - dataset: University-1652
+      task: Satellite-to-UAV cross-view retrieval
+      split: Official test split
+      metric: mAP
+      method: TriBranch
+      value: 93.32
+      source: Table I
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Flagship method result using the real-valued descriptor; reported as a percentage.
+    table_evidence_notes: Table I provides the canonical University-1652 aggregate results for the flagship TriBranch model
+      in both retrieval directions, so these rows are included. SUES-200 Table II is excluded because its results are separated
+      by altitude, and the repository rules exclude altitude-only variants. University-1652 compact-code results in Table
+      VI are also excluded because the primary real-valued retrieval path is the official flagship result and quantization
+      is an auxiliary analysis. All extracted rows are marked unverified for manual checking against the final published version.
+    code_url: null
+    needs_review: true
+  automation:
+    last_processed_date: '2026-12-14'
+- id: 074594a3848b
+  title: 'StructGeo: Beyond Element Similarity via Scene Structure Consistency for UAV-Satellite Geo-Localization'
+  year: 2026
+  venue: arXiv
+  authors:
+  - Xuhao Chen
+  - Zhiwei Wei
+  - Yuanben Zhang
+  - Mugen Peng
+  - Wenjia Xu
+  abstract: UAV-satellite geo-localization casts the positioning of unmanned aerial vehicles (UAVs) as a retrieval problem,
+    yet drastic view discrepancies make reliable cross-view representations difficult to learn. Existing methods mainly derive
+    retrieval evidence from the discriminability of individual visual elements, whose appearances frequently recur across
+    regions and thus remain ambiguous; we instead exploit their scene structure, which describes how local scene elements
+    are arranged and provides more distinctive and view-robust cues. Based on this observation, we propose StructGeo, which
+    localizes UAV images by learning scene structure and encouraging its consistency across views. StructGeo first models
+    how local scene elements semantically interact and are spatially arranged, transforming isolated patches into relation-enhanced
+    representations. It then aggregates these representations into compact structural components through prototypes shared
+    by the two views, yielding comparable descriptors without any explicit local correspondence. Rather than aligning images
+    only at the holistic level, StructGeo further encourages consistency between these structural components of matched UAV-satellite
+    pairs, making it more robust to partial and repetitive scenes than conventional pairwise contrastive learning. Extensive
+    experiments on GTA-UAV, XIAN-VisLoc, and University-1652 demonstrate that StructGeo consistently outperforms state-of-the-art
+    methods, reducing the top-1 localization error (Dis@1) by 54.8% over the best competitor on XIAN-VisLoc under the cross-area
+    setting.
+  publication_date: '2026-12-07'
+  urls:
+    paper: http://arxiv.org/abs/2612.11223v1
+    pdf: http://arxiv.org/pdf/2612.11223v1
+    code: ''
+    project: ''
+  source:
+    semantic_scholar_id: ''
+    doi: 10.48550/arxiv.2612.11223
+    arxiv_id: 2612.11223v1
+    openalex_id: https://openalex.org/W7248816256
+  discovery:
+    found_date: '2026-12-14'
+    found_by:
+    - source: arxiv
+      keyword: UAV-view geo-localization
+    - source: arxiv
+      keyword: drone-view geo-localization
+    - source: openalex
+      keyword: coarse-to-fine UAV geo-localization
+    - source: openalex
+      keyword: DenseUAV
+    - source: openalex
+      keyword: UAV-VisLoc
+    - source: openalex
+      keyword: GTA-UAV
+    - source: openalex
+      keyword: Game4Loc
+    - source: openalex
+      citation_of: University-1652
+      seed_title: 'University-1652: A Multi-view Multi-source Benchmark for Drone-based Geo-localization'
+    - source: openalex
+      citation_of: DenseUAV
+      seed_title: Vision-Based UAV Self-Positioning in Low-Altitude Urban Environments
+    - source: openalex
+      citation_of: GTA-UAV
+      seed_title: 'Game4Loc: A UAV Geo-Localization Benchmark from Game Data'
+    last_seen_date: '2026-12-14'
+  status: parsed
+  verified: false
+  classification:
+    is_cvgl: true
+    is_uav_related: true
+    main_category: retrieval
+    relevance_score: 0.95
+    tags:
+    - uav-satellite
+    - cross-view-retrieval
+    - scene-structure
+    - prototype-learning
+    - contrastive-learning
+    datasets:
+    - GTA-UAV
+    - University-1652
+    possible_leaderboard: true
+    reason: The paper explicitly addresses UAV-satellite cross-view geo-localization as a retrieval problem, proposing StructGeo
+      with scene-structure consistency learning and evaluating on GTA-UAV, XIAN-VisLoc, and University-1652. XIAN-VisLoc is
+      not in the known benchmark list, so only recognized benchmarks are recorded.
+    needs_review: false
+    minimax_main_category: retrieval
+  dataset_open_source_checks:
+    XIAN-VisLoc:
+      is_open_source: true
+      evidence_url: https://huggingface.co/datasets/VERYBC/XIAN_Visloc
+      reason: A Hugging Face dataset search for 'XIAN-VisLoc' returned one public dataset entry, VERYBC/XIAN_Visloc, with
+        a Viewer link and download counts (14.8k, 2.09k), indicating a publicly accessible data page with download access.
+        The arXiv abstract only mentions XIAN-VisLoc as an evaluation benchmark, but the Hugging Face listing provides concrete
+        public access.
+  summary:
+    summary_en: UAV–satellite geo-localization is formulated as cross-view image retrieval, but severe viewpoint, scale, illumination,
+      and partial-overlap discrepancies make global descriptors and individual local elements unreliable for identifying geographic
+      locations. StructGeo addresses this by learning scene structure rather than relying only on element appearance. Its
+      Semantic-Spatial Graph Reasoning module models interactions among patch-level scene elements and combines them with
+      spatial relations from the image grid. Latent Structural Component Aggregation then softly assigns relation-enhanced
+      patches to shared learnable prototypes, producing compact structural components that are directly comparable across
+      UAV and satellite views without explicit patch correspondence. Structural Component Consistency Learning aligns components
+      of matched image pairs using overlap-weighted supervision, while a weighted fusion head combines global, local relational,
+      and structural-component features into a unified retrieval descriptor. The method is evaluated on GTA-UAV, XIAN-VisLoc,
+      and University-1652 under cross-area, same-area, and bidirectional retrieval protocols. Results report consistent improvements
+      over prior methods, with particularly substantial gains in cross-area generalization on XIAN-VisLoc. Ablation results
+      attribute the improvements to graph reasoning, structural aggregation, and cross-view consistency learning.
+    main_category: retrieval
+    category_confirmed: true
+    classification_reason: The paper explicitly casts UAV–satellite geo-localization as a retrieval problem. It learns a shared
+      embedding for UAV and satellite images and retrieves the corresponding satellite location using cosine similarity, rather
+      than directly regressing a pose or performing explicit correspondence-based localization.
+    benchmarks:
+    - GTA-UAV
+    - XIAN-VisLoc
+    - University-1652
+    main_modules:
+    - Siamese shared visual encoder with global and patch representations
+    - Semantic-Spatial Graph Reasoning (S2Graph)
+    - Latent Structural Component Aggregation (LSCA)
+    - Structural Component Consistency Learning (SCCL)
+    - Weighted InfoNCE image-level retrieval objective
+    - Weighted fusion of global, relation-enhanced local, and structural-component descriptors
+    - Cosine-similarity retrieval
+    reported_results:
+    - On GTA-UAV cross-area evaluation, StructGeo reports 65.80 R@1, 89.43 R@5, 75.87 AP, 80.11 SDM@3, and 253.03 m Dis@1.
+    - On GTA-UAV same-area evaluation, StructGeo reports 89.75 R@1, 98.75 R@5, 93.83 AP, 89.01 SDM@3, and 116.58 m Dis@1.
+    - On XIAN-VisLoc cross-area evaluation, StructGeo reports 81.76 R@1, 66.35 AP, and 285.42 m Dis@1.
+    - On XIAN-VisLoc same-area evaluation, StructGeo reports 76.23 R@1, 77.98 AP, and 175.66 m Dis@1.
+    - On University-1652 UAV-to-satellite retrieval, StructGeo reports 94.75 R@1 and 95.62 AP.
+    - On University-1652 satellite-to-UAV retrieval, StructGeo reports 96.29 R@1 and 94.06 AP.
+    - The paper states that StructGeo consistently outperforms the compared state-of-the-art methods, with especially large
+      gains in the XIAN-VisLoc cross-area setting.
+    leaderboard_metrics:
+    - dataset: GTA-UAV
+      task: UAV-to-satellite geo-localization retrieval
+      split: cross-area
+      metric: R@1
+      method: StructGeo
+      value: '65.80'
+      source: Table 1
+      official_or_reproduced: official
+      verified: false
+      notes: Flagship method result under the stated standard cross-area protocol.
+    - dataset: GTA-UAV
+      task: UAV-to-satellite geo-localization retrieval
+      split: cross-area
+      metric: R@5
+      method: StructGeo
+      value: '89.43'
+      source: Table 1
+      official_or_reproduced: official
+      verified: false
+      notes: Flagship method result under the stated standard cross-area protocol.
+    - dataset: GTA-UAV
+      task: UAV-to-satellite geo-localization retrieval
+      split: cross-area
+      metric: AP
+      method: StructGeo
+      value: '75.87'
+      source: Table 1
+      official_or_reproduced: official
+      verified: false
+      notes: Flagship method result under the stated standard cross-area protocol.
+    - dataset: GTA-UAV
+      task: UAV-to-satellite geo-localization retrieval
+      split: cross-area
+      metric: SDM@3
+      method: StructGeo
+      value: '80.11'
+      source: Table 1
+      official_or_reproduced: official
+      verified: false
+      notes: Flagship method result under the stated standard cross-area protocol.
+    - dataset: GTA-UAV
+      task: UAV-to-satellite geo-localization retrieval
+      split: cross-area
+      metric: Dis@1
+      method: StructGeo
+      value: 253.03 m
+      source: Table 1
+      official_or_reproduced: official
+      verified: false
+      notes: Top-1 localization distance error; lower is better.
+    - dataset: GTA-UAV
+      task: UAV-to-satellite geo-localization retrieval
+      split: same-area
+      metric: R@1
+      method: StructGeo
+      value: '89.75'
+      source: Table 1
+      official_or_reproduced: official
+      verified: false
+      notes: Flagship method result under the stated standard same-area protocol.
+    - dataset: GTA-UAV
+      task: UAV-to-satellite geo-localization retrieval
+      split: same-area
+      metric: R@5
+      method: StructGeo
+      value: '98.75'
+      source: Table 1
+      official_or_reproduced: official
+      verified: false
+      notes: Flagship method result under the stated standard same-area protocol.
+    - dataset: GTA-UAV
+      task: UAV-to-satellite geo-localization retrieval
+      split: same-area
+      metric: AP
+      method: StructGeo
+      value: '93.83'
+      source: Table 1
+      official_or_reproduced: official
+      verified: false
+      notes: Flagship method result under the stated standard same-area protocol.
+    - dataset: GTA-UAV
+      task: UAV-to-satellite geo-localization retrieval
+      split: same-area
+      metric: SDM@3
+      method: StructGeo
+      value: '89.01'
+      source: Table 1
+      official_or_reproduced: official
+      verified: false
+      notes: Flagship method result under the stated standard same-area protocol.
+    - dataset: GTA-UAV
+      task: UAV-to-satellite geo-localization retrieval
+      split: same-area
+      metric: Dis@1
+      method: StructGeo
+      value: 116.58 m
+      source: Table 1
+      official_or_reproduced: official
+      verified: false
+      notes: Top-1 localization distance error; lower is better.
+    - dataset: XIAN-VisLoc
+      task: UAV-to-satellite geo-localization retrieval
+      split: cross-area
+      metric: Dis@1
+      method: StructGeo
+      value: 285.42 m
+      source: Table 2
+      official_or_reproduced: official
+      verified: false
+      notes: Top-1 localization distance error; lower is better.
+    - dataset: XIAN-VisLoc
+      task: UAV-to-satellite geo-localization retrieval
+      split: same-area
+      metric: Dis@1
+      method: StructGeo
+      value: 175.66 m
+      source: Table 2
+      official_or_reproduced: official
+      verified: false
+      notes: Top-1 localization distance error; lower is better.
+    - dataset: University-1652
+      task: UAV-to-satellite geo-localization retrieval
+      split: U-to-S
+      metric: R@1
+      method: StructGeo
+      value: '94.75'
+      source: Table 3
+      official_or_reproduced: official
+      verified: false
+      notes: Flagship method result under the standard University-1652 protocol.
+    - dataset: University-1652
+      task: UAV-to-satellite geo-localization retrieval
+      split: U-to-S
+      metric: AP
+      method: StructGeo
+      value: '95.62'
+      source: Table 3
+      official_or_reproduced: official
+      verified: false
+      notes: Flagship method result under the standard University-1652 protocol.
+    - dataset: University-1652
+      task: satellite-to-UAV geo-localization retrieval
+      split: S-to-U
+      metric: R@1
+      method: StructGeo
+      value: '96.29'
+      source: Table 3
+      official_or_reproduced: official
+      verified: false
+      notes: Flagship method result under the standard University-1652 protocol.
+    - dataset: University-1652
+      task: satellite-to-UAV geo-localization retrieval
+      split: S-to-U
+      metric: AP
+      method: StructGeo
+      value: '94.06'
+      source: Table 3
+      official_or_reproduced: official
+      verified: false
+      notes: Flagship method result under the standard University-1652 protocol.
+    table_evidence_notes: 'Metrics are transcribed from the explicit main comparison tables: GTA-UAV in Table 1, XIAN-VisLoc
+      in Table 2, and University-1652 in Table 3. The GTA-UAV and XIAN-VisLoc cross-area and same-area splits are standard
+      protocols explicitly described in the paper. XIAN-VisLoc uses AMS+CMS for training and AMS-only evaluation. University-1652
+      uses the official UAV/satellite identity split and reports the two canonical retrieval directions. Ablations, backbone
+      variants, overlap subsets, efficiency measurements, and qualitative results are excluded. All entries are marked unverified
+      for manual checking.'
+    code_url: https://github.com/IntelliSensing/StructGeo
+    needs_review: true
+  automation:
+    last_processed_date: '2026-12-14'
+- id: c134e7c3bab2
+  title: Semantic-guided local feature learning with stability-aware detection for UAV visual localization
+  year: 2026
+  venue: International Journal of Remote Sensing
+  authors:
+  - Helin Wang
+  - Yujin Kuang
+  - Tianyu Li
+  - Jian Wu
+  - Ruijie Chen
+  - Yuan Yang
+  - Yating Wang
+  - Xiaoguo Zhang
+  abstract: Absolute visual localization uses geometric correspondences between images captured by unmanned aerial vehicles
+    (UAVs) and geo-referenced maps to estimate UAV poses in environments where global navigation satellite system (GNSS) signals
+    are unavailable. Long-term visual localization remains challenging under large changes in viewpoint and scale and variations
+    in scene appearance over time. To address these challenges, we propose a semantic-aware UAV visual localization framework
+    that uses pixel-level semantic information to guide local feature learning for cross-view matching. Specifically, our
+    framework introduces the self-supervised vision transformer, DINOv2, as a teacher network. By exploiting its deep semantic
+    representation capabilities to supervise feature descriptor learning, we extract robust sparse features from retrieved
+    image pairs. The Semantic Layout Guided Module (SLGM) uses the distilled semantic representations to aggregate high-resolution
+    local features across pixels with similar semantic responses and thereby reduce matching ambiguity across semantic boundaries.
+    A semantic-gated joint supervision mechanism combines semantic stability and geometric consistency to guide keypoint detection.
+    We also construct ZJ-UAV, a dataset for evaluating six-degree-of-freedom UAV localization in real-world settings. It includes
+    UAV imagery with reference poses, high-resolution digital surface models, aerial orthophotos, and satellite imagery. On
+    ZJ-UAV, our method achieves a joint pose success rate of 66.7% at position and rotation error thresholds of 5 m and 5
+    ∘, respectively, and a matching speed of 16.6FPS. Additional experiments on the public RealUAV dataset further demonstrate
+    the effectiveness of the proposed method in 2-D scene matching.
+  publication_date: '2026-12-08'
+  urls:
+    paper: https://doi.org/10.1080/01431161.2026.2775123
+    pdf: ''
+    code: ''
+    project: ''
+  source:
+    semantic_scholar_id: ''
+    doi: 10.1080/01431161.2026.2775123
+    arxiv_id: ''
+    openalex_id: https://openalex.org/W7248813143
+  discovery:
+    found_date: '2026-12-14'
+    found_by:
+    - source: openalex
+      citation_of: University-1652
+      seed_title: 'University-1652: A Multi-view Multi-source Benchmark for Drone-based Geo-localization'
+    - source: openalex
+      citation_of: SUES-200
+      seed_title: 'SUES-200: A Multi-height Multi-scene Cross-view Image Benchmark Across Drone and Satellite'
+    - source: openalex
+      citation_of: DenseUAV
+      seed_title: Vision-Based UAV Self-Positioning in Low-Altitude Urban Environments
+    - source: openalex
+      citation_of: UAV-VisLoc
+      seed_title: 'UAV-VisLoc: A Large-scale Dataset for UAV Visual Localization'
+    last_seen_date: '2026-12-14'
+  status: parsed
+  verified: false
+  classification:
+    is_cvgl: true
+    is_uav_related: true
+    main_category: fine_pose_localization
+    relevance_score: 0.9
+    tags:
+    - cross-view matching
+    - local features
+    - semantic guidance
+    - 6-DoF pose estimation
+    - keypoint detection
+    - DINOv2
+    datasets:
+    - ZJ-UAV
+    - RealUAV
+    possible_leaderboard: false
+    reason: Proposes semantic-guided local feature learning for UAV-to-map/satellite cross-view matching to estimate 6-DoF
+      UAV poses; introduces ZJ-UAV dataset and reports joint position/rotation success rate, fitting fine_pose_localization
+      rather than pure retrieval.
+    needs_review: false
+    minimax_main_category: fine_pose_localization
+  summary:
+    summary_en: This paper addresses six-degree-of-freedom UAV visual localization in GNSS-denied environments by matching
+      UAV images with geo-referenced maps under large viewpoint, scale, and appearance changes. The proposed framework uses
+      DINOv2 as a self-supervised teacher to supervise pixel-level semantic representations and guide robust local descriptor
+      learning for cross-view matching. Its Semantic Layout Guided Module aggregates high-resolution features across pixels
+      with similar semantic responses, reducing ambiguity near semantic boundaries. A semantic-gated joint supervision mechanism
+      combines semantic stability with geometric consistency for keypoint detection. The authors also introduce ZJ-UAV, a
+      real-world localization dataset containing UAV imagery with reference poses, high-resolution digital surface models,
+      aerial orthophotos, and satellite imagery. On ZJ-UAV, the method reports a 66.7% joint pose success rate at thresholds
+      of 5 m position error and 5° rotation error, with matching at 16.6 FPS. Additional experiments on the public RealUAV
+      dataset assess two-dimensional scene matching.
+    main_category: fine_pose_localization
+    category_confirmed: true
+    classification_reason: The method estimates UAV poses from geometric correspondences between UAV imagery and geo-referenced
+      maps, and the principal ZJ-UAV protocol explicitly evaluates six-degree-of-freedom position and orientation errors.
+      This directly supports the fine-pose-localization category rather than image retrieval or global-to-local unification.
+    benchmarks:
+    - ZJ-UAV
+    - RealUAV
+    main_modules:
+    - DINOv2 teacher network for pixel-level semantic supervision
+    - Semantic Layout Guided Module (SLGM)
+    - Semantic-gated joint supervision mechanism
+    - Stability-aware keypoint detector
+    - Cross-view local feature descriptor and matching pipeline
+    reported_results:
+    - 'ZJ-UAV joint pose success rate: 66.7% at 5 m position and 5° rotation error thresholds'
+    - 'ZJ-UAV matching speed: 16.6 FPS'
+    - Additional experiments on RealUAV demonstrate effectiveness for 2-D scene matching
+    leaderboard_metrics: []
+    table_evidence_notes: The abstract explicitly reports the flagship method's ZJ-UAV joint pose success rate and matching
+      speed, but ZJ-UAV is not identified as public or open-source, so it is excluded under the repository's leaderboard inclusion
+      rules. No explicit RealUAV numerical result or result table is provided in the available text. The reported ZJ-UAV values
+      are therefore not included as leaderboard-ready rows.
+    code_url: null
+    needs_review: true
+  automation:
+    last_processed_date: '2026-12-14'
+- id: 9545cbb07897
+  title: 'STEAM: Stable Self-Training with Elastic Matching and Adaptive Purification'
+  year: 2026
+  venue: arXiv
+  authors:
+  - Shaoxiang Wang
+  - Kejia Zhang
+  - Haiwei Pan
+  - Lan Zhang
+  abstract: Cross-view geo-localization (CVGL) aims to achieve GPS-free localization by matching drone-view images with corresponding
+    satellite-view images. Existing supervised methods rely on large-scale manually annotated cross-view image pairs, making
+    them costly and difficult to scale. In contrast, existing unsupervised approaches typically depend on generative models
+    or clustering-based stage-wise optimization, which are prone to distribution bias and the accumulation of noisy pseudo-labels.
+    To address these limitations, we propose STEAM (Stable Self-Training with Elastic Matching and Adaptive Purification),
+    an end-to-end unsupervised cross-view geo-localization framework that performs self-training directly on real drone and
+    satellite images. Specifically, the proposed Stable Spatial-Aware Module enhances the stability of feature representations,
+    Elastic Matching discovers high-quality cross-view pseudo-labels, and Adaptive Purification dynamically maintains a reliable
+    pseudo-label repository throughout the self-training process. Extensive experiments on the University-1652 and SUES-200
+    benchmarks demonstrate that STEAM achieves state-of-the-art performance among all existing unsupervised methods and delivers
+    performance comparable to supervised approaches, validating the effectiveness and superiority of the proposed framework.
+    The source code is available at https://github.com/wsx-heu/STEAM.git.
+  publication_date: '2026-07-10'
+  urls:
+    paper: http://arxiv.org/abs/2607.09057v1
+    pdf: http://arxiv.org/pdf/2607.09057v1
+    code: ''
+    project: ''
+  source:
+    semantic_scholar_id: ''
+    doi: ''
+    arxiv_id: 2607.09057v1
+    openalex_id: ''
+  discovery:
+    found_date: '2026-07-14'
+    found_by:
+    - source: arxiv
+      keyword: SUES-200
+    - source: arxiv
+      keyword: University-1652
+    last_seen_date: '2026-07-14'
+  status: parsed
+  verified: false
+  classification:
+    is_cvgl: true
+    is_uav_related: true
+    main_category: retrieval
+    relevance_score: 0.95
+    tags:
+    - unsupervised
+    - self-training
+    - pseudo-label
+    - drone-to-satellite
+    - cross-view-retrieval
+    datasets:
+    - University-1652
+    - SUES-200
+    possible_leaderboard: true
+    reason: Proposes an unsupervised self-training framework for drone-view to satellite-view image matching (CVGL), evaluated
+      on University-1652 and SUES-200, which are standard UAV cross-view geo-localization retrieval benchmarks.
+    needs_review: false
+    minimax_main_category: retrieval
+  summary:
+    summary_en: Cross-view geo-localization seeks to localize drone imagery by retrieving corresponding satellite images without
+      relying on manually annotated drone–satellite pairs. STEAM is an end-to-end unsupervised framework that self-trains
+      directly on real unpaired images, avoiding generated-image warm-up, clustering initialization, and staged optimization.
+      Its Stable Spatial-Aware Module uses shared-weight ConvNeXt-Base branches with nonlinear multi-head spatial attention
+      to stabilize representations. Elastic Matching combines Bidirectional Top-K Soft Matching with a cosine-decayed similarity-margin
+      threshold to identify high-confidence pseudo-labels while accommodating many-to-one drone-to-satellite relationships.
+      Adaptive Purification maintains a historical pseudo-label repository through confidence-aware replacement, age-aware
+      tracking, and removal of expired labels; repository pairs then supervise training with symmetric InfoNCE loss. Experiments
+      use University-1652 and SUES-200 under drone-to-satellite and satellite-to-drone retrieval protocols. The paper reports
+      that STEAM outperforms existing unsupervised competitors on both benchmarks and approaches supervised performance, while
+      ablations confirm complementary gains from all three components.
+    main_category: retrieval
+    category_confirmed: true
+    classification_reason: The task is drone-to-satellite and satellite-to-drone image retrieval for GPS-free cross-view localization.
+      The method learns shared representations and retrieves corresponding locations without explicit pose regression or navigation
+      assistance.
+    benchmarks:
+    - University-1652
+    - SUES-200
+    main_modules:
+    - Stable Spatial-Aware Module (SSA) with shared-weight ConvNeXt-Base branches and nonlinear multi-head spatial attention
+    - Elastic Matching (ElMa) with Bidirectional Top-K Soft Matching and Dynamic Threshold Filtering
+    - Adaptive Purification (AdPu) with Confidence-aware Update, Age-aware Update, and Expired Label Removal
+    - Symmetric InfoNCE optimization using reliable pseudo-label pairs
+    reported_results:
+    - On University-1652, STEAM is reported as outperforming all listed unsupervised methods in both drone-to-satellite and
+      satellite-to-drone retrieval, with performance comparable to leading supervised methods.
+    - On SUES-200, direct fully unsupervised STEAM is reported as outperforming the listed unsupervised competitors across
+      the evaluated retrieval settings and altitudes.
+    - STEAM fine-tuned from University-1652 unsupervised pretrained weights is reported to further improve SUES-200 results.
+    - The progressive ablation reports that SSA, elastic matching, and adaptive purification each contribute complementary
+      retrieval and pseudo-label quality improvements.
+    leaderboard_metrics:
+    - dataset: University-1652
+      task: Drone-to-Satellite cross-view geo-localization
+      split: canonical test split
+      metric: R@1
+      method: STEAM
+      value: 95.26
+      source: Table 1
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Flagship unsupervised method; percentage value explicitly reported in the paper.
+    - dataset: University-1652
+      task: Drone-to-Satellite cross-view geo-localization
+      split: canonical test split
+      metric: AP
+      method: STEAM
+      value: 96.08
+      source: Table 1
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Flagship unsupervised method; percentage value explicitly reported in the paper.
+    - dataset: University-1652
+      task: Satellite-to-Drone cross-view geo-localization
+      split: canonical test split
+      metric: R@1
+      method: STEAM
+      value: 96.01
+      source: Table 1
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Flagship unsupervised method; percentage value explicitly reported in the paper.
+    - dataset: University-1652
+      task: Satellite-to-Drone cross-view geo-localization
+      split: canonical test split
+      metric: AP
+      method: STEAM
+      value: 94.21
+      source: Table 1
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Flagship unsupervised method; percentage value explicitly reported in the paper.
+    - dataset: SUES-200
+      task: Drone-to-Satellite cross-view geo-localization
+      split: 150m
+      metric: R@1
+      method: STEAM
+      value: 94.45
+      source: Table 2
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Official altitude-specific retrieval protocol; direct fully unsupervised flagship result.
+    - dataset: SUES-200
+      task: Drone-to-Satellite cross-view geo-localization
+      split: 150m
+      metric: AP
+      method: STEAM
+      value: 95.56
+      source: Table 2
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Official altitude-specific retrieval protocol; direct fully unsupervised flagship result.
+    - dataset: SUES-200
+      task: Drone-to-Satellite cross-view geo-localization
+      split: 200m
+      metric: R@1
+      method: STEAM
+      value: 97.43
+      source: Table 2
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Official altitude-specific retrieval protocol; direct fully unsupervised flagship result.
+    - dataset: SUES-200
+      task: Drone-to-Satellite cross-view geo-localization
+      split: 200m
+      metric: AP
+      method: STEAM
+      value: 97.88
+      source: Table 2
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Official altitude-specific retrieval protocol; direct fully unsupervised flagship result.
+    - dataset: SUES-200
+      task: Drone-to-Satellite cross-view geo-localization
+      split: 250m
+      metric: R@1
+      method: STEAM
+      value: 98.63
+      source: Table 2
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Official altitude-specific retrieval protocol; direct fully unsupervised flagship result.
+    - dataset: SUES-200
+      task: Drone-to-Satellite cross-view geo-localization
+      split: 250m
+      metric: AP
+      method: STEAM
+      value: 98.96
+      source: Table 2
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Official altitude-specific retrieval protocol; direct fully unsupervised flagship result.
+    - dataset: SUES-200
+      task: Drone-to-Satellite cross-view geo-localization
+      split: 300m
+      metric: R@1
+      method: STEAM
+      value: 99.1
+      source: Table 2
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Official altitude-specific retrieval protocol; direct fully unsupervised flagship result.
+    - dataset: SUES-200
+      task: Drone-to-Satellite cross-view geo-localization
+      split: 300m
+      metric: AP
+      method: STEAM
+      value: 99.33
+      source: Table 2
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Official altitude-specific retrieval protocol; direct fully unsupervised flagship result.
+    - dataset: SUES-200
+      task: Satellite-to-Drone cross-view geo-localization
+      split: 150m
+      metric: R@1
+      method: STEAM
+      value: 97.5
+      source: Table 2
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Official altitude-specific retrieval protocol; direct fully unsupervised flagship result.
+    - dataset: SUES-200
+      task: Satellite-to-Drone cross-view geo-localization
+      split: 150m
+      metric: AP
+      method: STEAM
+      value: 93.16
+      source: Table 2
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Official altitude-specific retrieval protocol; direct fully unsupervised flagship result.
+    - dataset: SUES-200
+      task: Satellite-to-Drone cross-view geo-localization
+      split: 200m
+      metric: R@1
+      method: STEAM
+      value: 97.5
+      source: Table 2
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Official altitude-specific retrieval protocol; direct fully unsupervised flagship result.
+    - dataset: SUES-200
+      task: Satellite-to-Drone cross-view geo-localization
+      split: 200m
+      metric: AP
+      method: STEAM
+      value: 95.01
+      source: Table 2
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Official altitude-specific retrieval protocol; direct fully unsupervised flagship result.
+    - dataset: SUES-200
+      task: Satellite-to-Drone cross-view geo-localization
+      split: 250m
+      metric: R@1
+      method: STEAM
+      value: 100.0
+      source: Table 2
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Official altitude-specific retrieval protocol; direct fully unsupervised flagship result.
+    - dataset: SUES-200
+      task: Satellite-to-Drone cross-view geo-localization
+      split: 250m
+      metric: AP
+      method: STEAM
+      value: 97.73
+      source: Table 2
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Official altitude-specific retrieval protocol; direct fully unsupervised flagship result.
+    - dataset: SUES-200
+      task: Satellite-to-Drone cross-view geo-localization
+      split: 300m
+      metric: R@1
+      method: STEAM
+      value: 97.5
+      source: Table 2
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Official altitude-specific retrieval protocol; direct fully unsupervised flagship result.
+    - dataset: SUES-200
+      task: Satellite-to-Drone cross-view geo-localization
+      split: 300m
+      metric: AP
+      method: STEAM
+      value: 97.66
+      source: Table 2
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Official altitude-specific retrieval protocol; direct fully unsupervised flagship result.
+    table_evidence_notes: University-1652 values are taken from the canonical aggregate row in Table 1. SUES-200 has no aggregate
+      row in Table 2, so the official retrieval directions and altitude-specific splits are retained. Only direct STEAM results
+      are extracted; STEAM* is excluded because it uses University-1652 pretrained weights, and ablation rows are excluded.
+      All values are paper-reported and marked unverified for manual checking.
+    code_url: https://github.com/wsx-heu/STEAM.git
+    needs_review: true
+  automation:
+    last_processed_date: '2026-12-14'
+- id: 903d7f4601ab
+  title: 'RigidAnchor: Cross-View Geo-Localization for UAV via Iterative Planar Rigid Alignment'
+  year: 2026
+  venue: arXiv
+  authors:
+  - Bo Wang
+  - Dekang Zhu
+  - Jian Li
+  - Zhipeng Meng
+  - Bo Wang
+  - Dewen Hu
+  abstract: 'A UAV that flies without GNSS has to estimate its absolute position and heading without any external signal.
+    Most existing methods for UAV-to-satellite cross-view geo-localization (U-S CVGL) treat the task as image retrieval: they
+    compress the UAV image and each satellite tile into separate descriptors, rank the tiles by their similarity, and return
+    the center of the best tile. The output can therefore only lie on a pre-defined grid, its accuracy is limited by the tile
+    size, and no heading is produced. Regressing the pose in a single pass removes the grid, but it leaves no chance to correct
+    the estimate afterwards. We observe that satellite tiles are not independent samples. They are laid on the map at a fixed
+    spacing, scale and orientation, so neighboring tiles join into one continuous satellite block with a consistent metric,
+    and a nadir UAV view of that block differs from it by a planar rigid transform only, i.e. a 2D translation plus an in-plane
+    rotation. We therefore reformulate U-S CVGL as solving for this transform between two images of different sizes. Position
+    and heading then become parts of one geometric quantity, and the accuracy is no longer limited by the tile grid. We propose
+    RigidAnchor, which solves the transform iteratively. The network encodes the two images and builds a multi-level correlation
+    pyramid between them. At each iteration, it indexes the pyramid with every aerial cell carried through the current estimate,
+    pools the descriptors of all cells into one hidden state, and lets two decoupled heads predict a translation increment
+    and a rotation increment, the latter being composed rather than added. On Bearing-UAV-90K, the cross-view mean errors
+    are 78.6% lower in position and 69.7% lower in heading than Bearing-UAV, and HSR@15 increases by 19.06 points. Code is
+    available at https://github.com/wwsource/RigidAnchor.'
+  publication_date: '2026-11-23'
+  urls:
+    paper: https://doi.org/10.48550/arxiv.2611.30278
+    pdf: ''
+    code: ''
+    project: ''
+  source:
+    semantic_scholar_id: ''
+    doi: 10.48550/arxiv.2611.30278
+    arxiv_id: ''
+    openalex_id: https://openalex.org/W7239440911
+  discovery:
+    found_date: '2026-12-14'
+    found_by:
+    - source: openalex
+      keyword: DenseUAV
+    - source: openalex
+      keyword: UAV-VisLoc
+    - source: openalex
+      keyword: GTA-UAV
+    - source: openalex
+      keyword: Game4Loc
+    - source: openalex
+      keyword: R2PLoc
+    - source: openalex
+      citation_of: University-1652
+      seed_title: 'University-1652: A Multi-view Multi-source Benchmark for Drone-based Geo-localization'
+    - source: openalex
+      citation_of: SUES-200
+      seed_title: 'SUES-200: A Multi-height Multi-scene Cross-view Image Benchmark Across Drone and Satellite'
+    - source: openalex
+      citation_of: DenseUAV
+      seed_title: Vision-Based UAV Self-Positioning in Low-Altitude Urban Environments
+    - source: openalex
+      citation_of: UAV-VisLoc
+      seed_title: 'UAV-VisLoc: A Large-scale Dataset for UAV Visual Localization'
+    - source: openalex
+      citation_of: GTA-UAV
+      seed_title: 'Game4Loc: A UAV Geo-Localization Benchmark from Game Data'
+    - source: openalex
+      citation_of: UAV-R2P
+      seed_title: 'R2PLoc: A Region-to-Point UAV Visual Geo-Localization Framework Leveraging Hierarchical Semantic Representation'
+    last_seen_date: '2026-12-14'
+  status: parsed
+  verified: false
+  classification:
+    is_cvgl: true
+    is_uav_related: true
+    main_category: fine_pose_localization
+    relevance_score: 0.95
+    tags:
+    - uav-to-satellite
+    - planar-rigid-alignment
+    - iterative-pose-estimation
+    - heading-estimation
+    - correlation-pyramid
+    - gnss-denied
+    datasets:
+    - Bearing-UAV-90K
+    possible_leaderboard: false
+    reason: The paper addresses UAV-to-satellite cross-view geo-localization, reformulating retrieval as iterative planar
+      rigid alignment to jointly estimate position and heading, which is fine pose localization rather than tile retrieval.
+      The only named dataset, Bearing-UAV-90K, is not in the known benchmark list, so it is recorded as-is and flagged for
+      review.
+    needs_review: true
+    minimax_main_category: fine_pose_localization
+  summary:
+    summary_en: RigidAnchor addresses GNSS-denied UAV-to-satellite cross-view geo-localization, jointly estimating absolute
+      position and heading rather than performing tile retrieval or one-shot pose regression. The method formulates localization
+      as iterative planar rigid alignment between a nadir UAV image and a continuous satellite block, whose relation is modeled
+      as 2D translation plus in-plane rotation. Its network jointly encodes the two images, constructs a multi-level correlation
+      pyramid, samples correspondence features using the current aerial alignment estimate, and pools them into a shared state.
+      Two decoupled heads then update translation and rotation, with rotation increments composed to preserve angular consistency.
+      Evaluation is conducted on Bearing-UAV-90K under the cross-view protocol. Relative to Bearing-UAV, the paper reports
+      78.6% lower mean position error, 69.7% lower mean heading error, and a 19.06-point increase in HSR@15. These results
+      indicate substantially improved localization accuracy and heading estimation compared with the stated baseline.
+    main_category: fine_pose_localization
+    category_confirmed: true
+    classification_reason: The task is UAV-to-satellite cross-view geo-localization, and the method directly estimates and
+      iteratively refines metric position and heading through a planar rigid transform. This is fine pose localization rather
+      than descriptor-based retrieval, navigation aided by external signals, or a unified global-to-local system.
+    benchmarks:
+    - Bearing-UAV-90K
+    main_modules:
+    - Dual-image feature encoding for UAV and satellite inputs
+    - Multi-level correlation pyramid
+    - Current-estimate-guided aerial-cell correlation indexing
+    - Descriptor pooling into a shared hidden state
+    - Decoupled translation-increment head
+    - Decoupled rotation-increment head with rotational composition
+    - Iterative planar rigid alignment
+    reported_results:
+    - On Bearing-UAV-90K cross-view evaluation, RigidAnchor reduces mean position error by 78.6% relative to Bearing-UAV.
+    - On Bearing-UAV-90K cross-view evaluation, RigidAnchor reduces mean heading error by 69.7% relative to Bearing-UAV.
+    - On Bearing-UAV-90K cross-view evaluation, RigidAnchor improves HSR@15 by 19.06 points relative to Bearing-UAV.
+    leaderboard_metrics: []
+    table_evidence_notes: The supplied evidence explicitly reports comparative position-error reduction, heading-error reduction,
+      and HSR@15 improvement for Bearing-UAV-90K in prose, but it does not provide an explicit result table with metric definitions,
+      split names, baseline values, or flagship absolute values. No leaderboard-ready metric rows can therefore be extracted
+      reliably. Bearing-UAV-90K is evaluated but is not among the repository's already tracked datasets, and the supplied
+      text does not clearly establish that its dataset download is publicly available.
+    code_url: https://github.com/wwsource/RigidAnchor
+    needs_review: true
+  automation:
+    last_processed_date: '2026-12-14'
+- id: cc980f17b614
+  title: Rethinking Drone-View Geo-Localization under Long-Term Temporal Drift
+  year: 2026
+  venue: arXiv
+  authors:
+  - Tao Liu
+  - Youwei Pang
+  - Jiaming Zuo
+  - Kan Ren
+  - Xiaoqi Zhao
+  abstract: Existing drone-view localization methods and benchmarks are primarily developed under single-temporal settings,
+    implicitly assuming that each location is represented by a single contemporary satellite observation. In practice, however,
+    satellite imagery may span years or decades, introducing substantial appearance changes that weaken cross-view correspondences.
+    Motivated by this limitation, we rethink drone-view localization from a long-term temporal perspective. To study this
+    problem systematically, we construct a multi-temporal extension of University-1652, termed \textbf{\ourdataset}, by collecting
+    historical satellite imagery from 1995 to 2025, yielding 53,637 images across 1,649 locations. The benchmark preserves
+    the location-level retrieval formulation and split assignments of retained locations, supporting evaluation with both
+    multi-temporal galleries and individual historical references. Based on this benchmark, we propose \textbf{AGKD}, an \textbf{A}symmetric
+    \textbf{G}eometric \textbf{K}nowledge \textbf{D}istillation framework for long-term multi-temporal cross-view localization.
+    AGKD distills geometric correspondence cues obtained offline to guide drone-to-satellite ranking, while employing complementary
+    identity-based supervision to enhance satellite-to-drone retrieval. Without bells and whistles, AGKD substantially outperforms
+    representative baselines on \ourdataset. Moreover, training with multi-temporal imagery consistently enhances cross-domain
+    generalization on real-world evaluation datasets. Our code and dataset will be publicly released at https://github.com/liutao23/LT-1652.
+  publication_date: '2026-12-04'
+  urls:
+    paper: http://arxiv.org/abs/2612.07281v1
+    pdf: http://arxiv.org/pdf/2612.07281v1
+    code: ''
+    project: ''
+  source:
+    semantic_scholar_id: ''
+    doi: 10.48550/arxiv.2612.07281
+    arxiv_id: 2612.07281v1
+    openalex_id: https://openalex.org/W7247341006
+  discovery:
+    found_date: '2026-12-14'
+    found_by:
+    - source: arxiv
+      keyword: UAV-view geo-localization
+    - source: arxiv
+      keyword: drone-view geo-localization
+    - source: openalex
+      keyword: UAV satellite homography localization
+    - source: openalex
+      keyword: DenseUAV
+    - source: openalex
+      citation_of: University-1652
+      seed_title: 'University-1652: A Multi-view Multi-source Benchmark for Drone-based Geo-localization'
+    - source: openalex
+      citation_of: SUES-200
+      seed_title: 'SUES-200: A Multi-height Multi-scene Cross-view Image Benchmark Across Drone and Satellite'
+    - source: openalex
+      citation_of: DenseUAV
+      seed_title: Vision-Based UAV Self-Positioning in Low-Altitude Urban Environments
+    last_seen_date: '2026-12-14'
+  status: parsed
+  verified: false
+  classification:
+    is_cvgl: true
+    is_uav_related: true
+    main_category: retrieval
+    relevance_score: 0.95
+    tags:
+    - drone-view
+    - cross-view
+    - multi-temporal
+    - knowledge-distillation
+    - benchmark
+    datasets:
+    - University-1652
+    - LT-1652
+    possible_leaderboard: true
+    reason: Proposes a multi-temporal extension of University-1652 for drone-to-satellite location-level retrieval and an
+      asymmetric geometric knowledge distillation method; squarely UAV cross-view geo-localization retrieval.
+    needs_review: false
+    minimax_main_category: retrieval
+  dataset_open_source_checks:
+    LT-1652:
+      is_open_source: true
+      evidence_url: https://huggingface.co/datasets/happyPHD/LT-1652
+      reason: A Hugging Face dataset page for happyPHD/LT-1652 exists (search result shows 1 dataset, 203k rows, with a Viewer),
+        providing a public data page/download location. The paper also states code and dataset will be publicly released.
+  summary:
+    summary_en: 'This paper addresses drone-view geo-localization under long-term temporal drift, where historical satellite
+      imagery of the same location can differ substantially in vegetation, illumination, structures, and appearance. It introduces
+      LT-1652, a multi-temporal extension of University-1652 containing historical satellite observations from 1995–2025,
+      while retaining location-level retrieval and split structure. The proposed AGKD framework uses a shared DINOv3 encoder
+      with multi-temporal identity contrastive learning, followed by asymmetric bidirectional distillation. Offline GIM-LoFTR
+      correspondence matching and MAGSAC homography estimation provide validity-gated geometric ranking targets for drone-to-satellite
+      retrieval, while identity-based targets guide satellite-to-drone retrieval. Training samples different historical observations
+      for each location, but inference relies only on global descriptors and cosine similarity, without local matching, geometric
+      verification, or temporal feature aggregation. On the main LT-1652 multi-temporal protocol, AGKD reports the strongest
+      results among the compared methods: 93.38% Recall@1 and 72.34% mAP for drone-to-satellite retrieval, and 82.00% Recall@1
+      and 72.59% mAP for satellite-to-drone retrieval. Cross-domain and cross-weather evaluations also indicate that multi-temporal
+      training generally improves generalization and robustness.'
+    main_category: retrieval
+    category_confirmed: true
+    classification_reason: The paper formulates drone-view geo-localization as location-level cross-view image retrieval and
+      evaluates bidirectional drone-satellite retrieval. Its contributions are a multi-temporal retrieval benchmark and a
+      descriptor-based retrieval method; it does not address camera pose estimation, unified global-to-local mapping, or navigation
+      assistance.
+    benchmarks:
+    - University-1652
+    - LT-1652
+    - SUES-200
+    - DenseUAV
+    - IRVL-328
+    main_modules:
+    - LT-1652 multi-temporal benchmark construction from cleaned University-1652 locations
+    - Shared DINOv3 ViT-B/16 global descriptor encoder
+    - Multi-temporal identity invariance learning with symmetric InfoNCE
+    - Offline GIM-LoFTR correspondence extraction and MAGSAC homography estimation
+    - Validity-gated inlier-ratio geometric teacher for drone-to-satellite ranking
+    - Identity-based satellite-to-drone ranking teacher
+    - Asymmetric bidirectional knowledge distillation
+    - Descriptor-only cosine-similarity inference
+    reported_results:
+    - AGKD achieves 93.38% Recall@1 and 72.34% mAP for drone-to-satellite retrieval on the full multi-temporal LT-1652 protocol.
+    - AGKD achieves 82.00% Recall@1 and 72.59% mAP for satellite-to-drone retrieval on the full multi-temporal LT-1652 protocol.
+    - Under the reported multi-temporal versus single-temporal training comparison, AGKD improves all 22 listed cross-domain
+      metrics, with an average gain of 5.42 percentage points.
+    - Multi-temporal training also improves the mean cross-weather Recall@1 and mAP for all nine evaluated methods.
+    leaderboard_metrics:
+    - dataset: LT-1652
+      task: Drone-to-satellite cross-view geo-localization
+      split: Full multi-temporal gallery
+      metric: Recall@1
+      method: AGKD
+      value: 93.38%
+      source: Table 2
+      official_or_reproduced: official
+      verified: false
+      notes: Flagship method and main multi-temporal benchmark protocol; LT-1652 is clearly stated to be publicly released.
+    - dataset: LT-1652
+      task: Drone-to-satellite cross-view geo-localization
+      split: Full multi-temporal gallery
+      metric: mAP
+      method: AGKD
+      value: 72.34%
+      source: Table 2
+      official_or_reproduced: official
+      verified: false
+      notes: Flagship method and main multi-temporal benchmark protocol.
+    - dataset: LT-1652
+      task: Satellite-to-drone cross-view geo-localization
+      split: Full multi-temporal gallery
+      metric: Recall@1
+      method: AGKD
+      value: 82.00%
+      source: Table 2
+      official_or_reproduced: official
+      verified: false
+      notes: Flagship method and main multi-temporal benchmark protocol.
+    - dataset: LT-1652
+      task: Satellite-to-drone cross-view geo-localization
+      split: Full multi-temporal gallery
+      metric: mAP
+      method: AGKD
+      value: 72.59%
+      source: Table 2
+      official_or_reproduced: official
+      verified: false
+      notes: Flagship method and main multi-temporal benchmark protocol.
+    table_evidence_notes: Only flagship AGKD results from Table 2's full multi-temporal LT-1652 protocol are included. The
+      University-1652 single-temporal columns, chronological-reference subsets, weather perturbations, altitude-specific SUES-200
+      results, ablations, base variants, and average-improvement rows are excluded from leaderboard metrics because they are
+      not the canonical full multi-temporal LT-1652 result. SUES-200, DenseUAV, and IRVL-328 are evaluation datasets, but
+      their table entries are split-specific or cross-domain transfer results rather than flagship canonical aggregate rows,
+      so no values are included from Table 3.
+    code_url: https://github.com/liutao23/LT-1652
+    needs_review: true
+  automation:
+    last_processed_date: '2026-12-14'
+- id: 3f3c53bcf792
+  title: 'PGCA-Net: Prototype-Guided Representation and Cross-View Assignment Consistency for UAV–Satellite Geo-Localization'
+  year: 2026
+  venue: Aerospace
+  authors:
+  - Lin Lin
+  - Jiahao Liao
+  - Jiaguo Tang
+  - Ruiqi Zhang
+  abstract: Matching unmanned aerial vehicle (UAV) images with georeferenced satellite imagery provides a potential visual
+    reference for geographic localization when Global Navigation Satellite System (GNSS) signals are unreliable. However,
+    large viewpoint and scale differences make local feature correspondence difficult. We propose PGCA-Net, a prototype-guided
+    cross-view assignment consistency network for UAV–satellite image geo-localization. Using a shared Vision Transformer
+    (ViT), the network combines a global classification-token (CLS) descriptor with prototype-conditioned local descriptors
+    obtained through soft patch-to-prototype assignment and weighted aggregation. We further introduce a cross-view assignment
+    consistency (XAC) loss that encourages UAV and satellite images of the same location to exhibit similar prototype-usage
+    statistics without requiring explicit patch-level correspondence. Experiments on University-1652 and DenseUAV evaluate
+    retrieval performance and robustness to query-side geometric perturbations. Under the standard University-1652 retrieval
+    protocol with 40 training epochs, PGCA-Net achieves 80.79% Recall@1 and 83.67% average precision (AP), outperforming the
+    Prototype baseline by 1.65 and 1.58 percentage points, respectively. In separate robustness experiments involving query-side
+    geometric perturbations, the Recall@1 improvements reach 5.86 percentage points at a scale factor of 0.70 and 4.00 percentage
+    points at a synthetic perspective perturbation strength of p = 0.2. Under the evaluated University-1652 protocol, these
+    results show improved retrieval performance with XAC, including larger gains under selected synthetic geometric perturbations.
+  publication_date: '2026-12-01'
+  urls:
+    paper: https://doi.org/10.3390/aerospace13121122
+    pdf: ''
+    code: ''
+    project: ''
+  source:
+    semantic_scholar_id: ''
+    doi: 10.3390/aerospace13121122
+    arxiv_id: ''
+    openalex_id: https://openalex.org/W7242014892
+  discovery:
+    found_date: '2026-12-14'
+    found_by:
+    - source: openalex
+      keyword: DenseUAV
+    - source: openalex
+      citation_of: University-1652
+      seed_title: 'University-1652: A Multi-view Multi-source Benchmark for Drone-based Geo-localization'
+    - source: openalex
+      citation_of: SUES-200
+      seed_title: 'SUES-200: A Multi-height Multi-scene Cross-view Image Benchmark Across Drone and Satellite'
+    - source: openalex
+      citation_of: DenseUAV
+      seed_title: Vision-Based UAV Self-Positioning in Low-Altitude Urban Environments
+    last_seen_date: '2026-12-14'
+  status: parsed
+  verified: false
+  classification:
+    is_cvgl: true
+    is_uav_related: true
+    main_category: retrieval
+    relevance_score: 0.97
+    tags:
+    - UAV-satellite
+    - cross-view
+    - image retrieval
+    - prototype learning
+    - ViT
+    - consistency loss
+    - robustness
+    datasets:
+    - University-1652
+    - DenseUAV
+    possible_leaderboard: true
+    reason: The paper proposes PGCA-Net for UAV–satellite cross-view geo-localization, evaluated on University-1652 and DenseUAV
+      with Recall@1 and AP retrieval metrics, matching the retrieval category.
+    needs_review: false
+    minimax_main_category: retrieval
+  summary:
+    summary_en: PGCA-Net addresses UAV–satellite geo-localization as cross-view image retrieval, aiming to retrieve georeferenced
+      satellite candidates when GNSS is unreliable and viewpoint and scale differences impede local correspondence. The method
+      uses a shared ViT-S backbone to extract a global CLS descriptor and patch features. Learnable prototypes softly assign
+      patches through normalized similarity, and assignment-weighted aggregation produces prototype-conditioned local descriptors
+      that are concatenated for similarity-based retrieval. A training-only cross-view assignment consistency loss aligns
+      image-level prototype-usage statistics between paired UAV and satellite images without requiring patch-level correspondence.
+      Classification, metric-learning, prediction-consistency, and optional prototype-decorrelation objectives provide additional
+      supervision. The paper evaluates University-1652 and DenseUAV under standard UAV-to-satellite retrieval protocols, together
+      with query-side scale and synthetic perspective perturbations, ablations, random-seed tests, and computational-cost
+      analysis. On University-1652, the flagship Prototype + XAC model reaches 80.79% Recall@1 and 83.67% AP, improving the
+      matched Prototype baseline by 1.65 and 1.58 percentage points. Gains are generally larger for reduced-scale and moderate
+      synthetic perspective queries. On DenseUAV, XAC improves the Prototype baseline, but the best Prototype-family Recall@1
+      remains below FSRA-b2, indicating that fine-grained discrimination among neighboring locations remains challenging.
+      XAC adds no separate consistency computation during inference, although prototype-based descriptors increase storage
+      requirements.
+    main_category: retrieval
+    category_confirmed: true
+    classification_reason: 'The paper explicitly formulates UAV–satellite geo-localization as a cross-view image retrieval
+      task: an individual UAV query is encoded independently and ranked against a georeferenced satellite gallery using feature
+      similarity. It does not estimate camera pose, continuous trajectory, or navigation drift, and it uses no GNSS, inertial,
+      or trajectory inputs.'
+    benchmarks:
+    - University-1652
+    - DenseUAV
+    main_modules:
+    - Shared ViT-Small encoder for UAV and satellite images
+    - Global CLS-token descriptor branch
+    - Learnable prototype bank with soft patch-to-prototype assignment
+    - Normalized assignment-weighted prototype-conditioned local aggregation
+    - Concatenation of normalized global and local retrieval descriptors
+    - Cross-view assignment consistency loss on matched image-level prototype-usage vectors
+    - Geographic-location classification supervision
+    - Weighted soft triplet metric-learning objective
+    - KL prediction-distribution consistency loss
+    - Auxiliary prototype-parameter decorrelation regularizer
+    reported_results:
+    - 'University-1652, 40 epochs: Prototype + XAC achieves 80.79% Recall@1, 93.44% Recall@5, 95.73% Recall@10, and 83.67%
+      AP.'
+    - 'University-1652, 40 epochs: the matched Prototype baseline achieves 79.14% Recall@1 and 82.09% AP, so XAC adds 1.65
+      and 1.58 percentage points, respectively.'
+    - 'University-1652, three seeds: Prototype + XAC averages 80.53% Recall@1 and 83.42% AP versus 79.22% and 82.18% for the
+      Prototype baseline.'
+    - 'DenseUAV, 40 epochs: Prototype + XAC achieves 75.37% Recall@1, 90.53% Recall@5, 95.08% Recall@10, and 63.68% AP.'
+    - 'DenseUAV, 40 epochs: FSRA-b2 achieves 77.26% Recall@1 and 65.00% AP, remaining stronger than PGCA-Net on Recall@1 and
+      AP.'
+    - 'University-1652 query-side scale robustness: Prototype + XAC improves Recall@1 by 5.86 percentage points over the Prototype
+      baseline at scale 0.70.'
+    - 'University-1652 query-side perspective robustness: Prototype + XAC improves Recall@1 by 4.00 percentage points over
+      the Prototype baseline at perturbation strength p = 0.2.'
+    - The location-grouped bootstrap reports a 95% confidence interval of [+0.6, +2.5] percentage points for the University-1652
+      Recall@1 gain and [+0.5, +2.6] points for the AP gain.
+    leaderboard_metrics: []
+    table_evidence_notes: 'Rows are taken from the paper''s main standard-protocol tables: University-1652 Table 2 and DenseUAV
+      Table 7. The paper states that established dataset protocols were adopted. University-1652 uses 37,855 UAV queries and
+      951 satellite gallery images, while DenseUAV uses 2,331 UAV queries and 18,198 satellite gallery images. Ablation rows,
+      alternative prototype counts, fixed-uniform controls, decorrelation variants, seed aggregates, and synthetic scale/perspective
+      stress-test results are intentionally excluded. All leaderboard entries are marked unverified because correspondence
+      with the repository''s official leaderboard definitions, splits, and evaluation scripts has not been manually confirmed.'
+    code_url: null
+    needs_review: true
+  automation:
+    last_processed_date: '2026-12-14'
+- id: dd96d8fe6774
+  title: 'OrthoSLAM: Aerial Localization and Mapping without a Surface Model'
+  year: 2026
+  venue: arXiv
+  authors:
+  - Oussema Dhaouadi
+  - Dominik Muhle
+  - Nick Alexander Hübner
+  - Markus H. Groß
+  - Daniel Cremers
+  abstract: 'Accurate six-degree-of-freedom localization is essential for unmanned aerial vehicle navigation when satellite
+    positioning is unreliable. Prior work has addressed this problem by matching live images against geographically referenced
+    orthophotos. Co-registered digital surface models (DSMs) provide height-aligned 3D anchor positions that enable perspective-n-point
+    camera localization. Misaligned, coarse, inaccurate, or out-of-date DSM data can corrupt this camera localization. We
+    propose OrthoBA, a sliding-window bundle adjustment estimator that jointly estimates georeferenced camera poses and landmark
+    heights without a DSM. We examine weak tilt constraints on flat ground and show how inertial and relative altitude measurements
+    can constrain both orientation and vertical drift. We then build OrthoSLAM on top of this back end and sensor constraints
+    to enable online localization and sparse mapping, using the orthophoto as the sole reference map. With an approximate
+    initial pose, the system achieves near-meter horizontal accuracy and higher joint pose recall than all baselines without
+    a DSM input across 10 synthetic and 26 real flights. With OrthoSLAM, we extend aerial localization and sparse mapping
+    to areas without a high-resolution surface model. Code: https://github.com/tum-vision/OrthoSLAM'
+  publication_date: '2026-12-02'
+  urls:
+    paper: https://doi.org/10.48550/arxiv.2612.04261
+    pdf: ''
+    code: ''
+    project: ''
+  source:
+    semantic_scholar_id: ''
+    doi: 10.48550/arxiv.2612.04261
+    arxiv_id: ''
+    openalex_id: https://openalex.org/W7242382947
+  discovery:
+    found_date: '2026-12-14'
+    found_by:
+    - source: openalex
+      keyword: UAV satellite homography localization
+  status: parsed
+  verified: false
+  classification:
+    is_cvgl: true
+    is_uav_related: true
+    main_category: fine_pose_localization
+    relevance_score: 0.82
+    tags:
+    - uav
+    - orthophoto
+    - bundle-adjustment
+    - slam
+    - pose-estimation
+    - dsm-free
+    - sparse-mapping
+    datasets: []
+    possible_leaderboard: false
+    reason: OrthoSLAM performs UAV localization by matching live aerial images against georeferenced orthophotos and estimating
+      6-DoF camera poses via bundle adjustment, which is cross-view (oblique aerial vs. orthophoto) fine pose localization.
+      It is not a retrieval benchmark paper and uses its own 10 synthetic and 26 real flights rather than the listed benchmarks.
+    needs_review: false
+    minimax_main_category: fine_pose_localization
+  summary:
+    summary_en: OrthoSLAM addresses six-degree-of-freedom UAV localization against georeferenced orthophotos when digital
+      surface models are unavailable, misaligned, coarse, inaccurate, or outdated. Its main technical contribution is OrthoBA,
+      a sliding-window bundle-adjustment backend that jointly estimates georeferenced camera poses and landmark heights without
+      DSM anchors. The system combines weak flat-ground tilt constraints with inertial and relative-altitude measurements
+      to constrain orientation and vertical drift, then adds sensor constraints to provide online localization and sparse
+      mapping using the orthophoto as the sole reference map. Evaluation covers 10 synthetic and 26 real flights. With an
+      approximate initial pose, the paper reports near-meter horizontal accuracy and higher joint pose recall than all DSM-free
+      baselines. The paper is categorized under Computer Vision and Pattern Recognition and is best classified as fine pose
+      localization because its central contribution is metric UAV camera-pose estimation rather than retrieval or a unified
+      global-to-local system.
+    main_category: fine_pose_localization
+    category_confirmed: true
+    classification_reason: The method jointly estimates georeferenced UAV camera poses and landmark heights from live imagery
+      matched to an orthophoto, with its flagship OrthoBA backend specifically designed for metric six-degree-of-freedom localization.
+      The associated OrthoSLAM system also performs online sparse mapping, but localization is the primary research problem.
+    benchmarks: []
+    main_modules:
+    - OrthoBA sliding-window bundle adjustment
+    - Joint georeferenced camera-pose and landmark-height estimation
+    - Weak flat-ground tilt constraints
+    - Inertial and relative-altitude constraints
+    - Orthophoto-only reference mapping
+    - Online UAV localization and sparse mapping
+    reported_results:
+    - Evaluation was conducted over 10 synthetic flights and 26 real flights.
+    - With an approximate initial pose, OrthoSLAM achieved near-meter horizontal accuracy.
+    - OrthoSLAM achieved higher joint pose recall than all tested baselines without DSM input.
+    leaderboard_metrics: []
+    table_evidence_notes: The supplied evidence contains only metadata and the abstract, not explicit result tables with dataset
+      names, metric definitions, or numerical values. The synthetic and real flights are not identified as named benchmarks,
+      and no listed leaderboard dataset or clearly public benchmark protocol is confirmed. Therefore, no leaderboard-ready
+      metrics are extracted.
+    code_url: https://github.com/tum-vision/OrthoSLAM
+    needs_review: true
+  automation:
+    last_processed_date: '2026-12-14'
+- id: cdf3e6e7a39d
+  title: 'One Affinity, Two Axes: Bidirectional Slot Attention for Iterative Aggregation across the Structure--Detail Spectrum
+    in Visual Retrieval'
+  year: 2026
+  venue: arXiv
+  authors:
+  - Zihang Wang
+  - Wenkai Zhu
+  - Lingdong Kong
+  - Teng Yan
+  - Ao Liang
+  - Shuyuan Li
+  - Xieyuanli Chen
+  - Dong Kong
+  - Guanyu Zong
+  abstract: 'Aggregating dense patch tokens into compact and discriminative global descriptors is central to visual retrieval.
+    Although foundation models provide rich local features, existing aggregation heads still rely on single-pass mappings
+    and lack an explicit mechanism to coordinate structural and fine-grained cues. Therefore, we propose Bidirectional Slot
+    Attention (BiSA), which reformulates aggregation as an iterative coupled system. Cross-Axis Consensus (CAC) progressively
+    refines learnable slots by interpreting a single shared token--slot affinity along two complementary axes. Along the competition
+    axis, slots vie for each token under a temperature shared across all of them, determining token ownership and inducing
+    a non-redundant scene decomposition. Along the selection axis, a slot-specific temperature governs the breadth of each
+    slot''s response, spanning a spectrum from broad layouts to sparse fine-grained details. Their consensus couples non-redundant
+    decomposition with multi-granular slot specialization. Furthermore, the two axes expose intrinsic token-reliability cues
+    at no extra cost: a token''s claim strength under competition and its salience under selection. Progressive Token Filtering
+    (PTF) converts these cues into a retention probability that down-weights unreliable tokens before the next CAC iteration,
+    without any segmentation branch or external prior, forming a self-reinforcing loop of competitive decomposition, selective
+    focusing, and feedback purification. Across all three retrieval tasks, BiSA leads on five of six place recognition benchmarks
+    (+4.2 R@1 on Baidu Mall), tops all 16 metrics of drone--satellite geo-localization (+8.4 R@1 at 150 m), and improves instance-level
+    retrieval on ROxford-Hard by 4.5 mAP points. Notably, the selection axis adds only 20 learnable scalars, yet improves
+    average R@1 by 2.8 points.'
+  publication_date: '2026-11-18'
+  urls:
+    paper: https://doi.org/10.48550/arxiv.2611.24371
+    pdf: ''
+    code: ''
+    project: ''
+  source:
+    semantic_scholar_id: ''
+    doi: 10.48550/arxiv.2611.24371
+    arxiv_id: ''
+    openalex_id: https://openalex.org/W7236736170
+  discovery:
+    found_date: '2026-12-14'
+    found_by:
+    - source: openalex
+      citation_of: University-1652
+      seed_title: 'University-1652: A Multi-view Multi-source Benchmark for Drone-based Geo-localization'
+    - source: openalex
+      citation_of: SUES-200
+      seed_title: 'SUES-200: A Multi-height Multi-scene Cross-view Image Benchmark Across Drone and Satellite'
+    last_seen_date: '2026-12-14'
+  status: parsed
+  verified: false
+  classification:
+    is_cvgl: true
+    is_uav_related: true
+    main_category: retrieval
+    relevance_score: 0.85
+    tags:
+    - drone-satellite
+    - geo-localization
+    - slot-attention
+    - aggregation
+    - place-recognition
+    datasets: []
+    possible_leaderboard: true
+    reason: The paper proposes a token aggregation head (BiSA) evaluated on drone-satellite geo-localization, reporting gains
+      across 16 metrics at 150 m, which is characteristic of UAV cross-view geo-localization retrieval benchmarks. However,
+      the abstract does not name any specific benchmark datasets, so dataset attribution is left empty pending verification.
+    needs_review: true
+    minimax_main_category: retrieval
+  summary:
+    summary_en: 'This paper addresses the construction of compact, discriminative global image descriptors for visual retrieval,
+      particularly place recognition and drone-to-satellite geo-localization. It argues that conventional aggregation heads
+      use single-pass mappings and do not explicitly coordinate scene structure with fine-grained visual details. The proposed
+      Bidirectional Slot Attention (BiSA) performs iterative aggregation through Cross-Axis Consensus (CAC), which interprets
+      one shared token-to-slot affinity along two axes: a competition axis that assigns token ownership to produce non-redundant
+      scene decomposition, and a selection axis whose slot-specific temperatures control responses ranging from broad layouts
+      to sparse details. Progressive Token Filtering (PTF) converts these affinities into reliability-based retention probabilities,
+      suppressing unreliable tokens before subsequent iterations. The abstract reports strong results across place recognition,
+      drone-satellite geo-localization, and instance-level retrieval. Specifically, it states that BiSA leads on five of six
+      place-recognition benchmarks, with a 4.2-point R@1 gain on Baidu Mall; tops all 16 metrics on drone-satellite geo-localization,
+      including an 8.4-point R@1 gain at 150 m; and improves ROxford-Hard mAP by 4.5 points. It also reports a 2.8-point average
+      R@1 gain from the selection axis.'
+    main_category: retrieval
+    category_confirmed: true
+    classification_reason: The paper's central objective is visual-retrieval descriptor aggregation, evaluated on place recognition,
+      drone-satellite geo-localization, and instance-level image retrieval. Its technical contribution is a retrieval-oriented
+      aggregation head rather than pose refinement, navigation assistance, or a unified global-to-local localization framework.
+    benchmarks:
+    - Baidu Mall
+    - drone-satellite geo-localization benchmarks
+    - ROxford-Hard
+    main_modules:
+    - Bidirectional Slot Attention (BiSA)
+    - Cross-Axis Consensus (CAC)
+    - competition axis with shared temperature
+    - selection axis with slot-specific temperatures
+    - Progressive Token Filtering (PTF)
+    - iterative reliability feedback and token purification
+    reported_results:
+    - BiSA leads on five of six place-recognition benchmarks.
+    - The abstract reports a +4.2 R@1 improvement on Baidu Mall.
+    - BiSA tops all 16 reported drone-satellite geo-localization metrics.
+    - The abstract reports an +8.4 R@1 improvement at the 150 m setting.
+    - BiSA improves instance-level retrieval on ROxford-Hard by 4.5 mAP points.
+    - The selection axis reportedly improves average R@1 by 2.8 points using 20 additional learnable scalars.
+    leaderboard_metrics: []
+    table_evidence_notes: The supplied evidence contains only bibliographic metadata and the abstract, not explicit result
+      tables. Although the abstract reports Baidu Mall, drone-satellite geo-localization, and ROxford-Hard values, it does
+      not provide enough information to map every value to a tracked dataset, standard protocol, or complete metric row. No
+      leaderboard-ready metrics are therefore extracted. The repository list provided by the user does not include Baidu Mall
+      or ROxford-Hard, and no named tracked drone-satellite dataset is identified in the available evidence.
+    code_url: null
+    needs_review: true
+  automation:
+    last_processed_date: '2026-12-14'
+- id: ccb9404305d8
+  title: 'ObliqueLoc: Continuous Oblique-View UAV Geo-Localization Using a Georeferenced 2D Map'
+  year: 2026
+  venue: arXiv
+  authors:
+  - Yu Liu
+  - Xiaoran Zhang
+  - Kejie Li
+  - Huaxin Xiao
+  abstract: Continuous geo-localization of oblique-view UAV imagery is challenging when a reference map provides horizontal
+    coordinates but no landmark elevations. We present ObliqueLoc, a framework that estimates horizontal position and heading
+    from monocular image sequences using a georeferenced 2D map without map-side elevation or a preconstructed 3D reference
+    model. Given calibrated camera intrinsics, pitch and roll, relative height, and an initial geographic prior, ObliqueLoc
+    reconstructs local geometry from overlapping image windows and aligns its horizontal projection with the map to recover
+    metric scale and an initial global trajectory. It then refines horizontal position and heading through bearing constraints
+    that do not require reconstructed landmark depths. An uncertainty-aware temporal estimator connects successive windows,
+    guides map search, and propagates estimates when visual updates are unavailable. We also introduce ObliqueUAV, a real-world
+    benchmark comprising 139 trajectories and 145,166 sampled frames with frame-level reference poses. Experiments on MovingDrone
+    and ObliqueUAV evaluate localization accuracy and output continuity. On ObliqueUAV, the proposed method achieves 100%
+    valid-output coverage and a median horizontal error of 3.386 m. These results support map-referenced localization without
+    map-side elevation, while highlighting limitations in heading accuracy and computational cost.
+  publication_date: '2026-12-03'
+  urls:
+    paper: http://arxiv.org/abs/2612.04930v1
+    pdf: http://arxiv.org/pdf/2612.04930v1
+    code: ''
+    project: ''
+  source:
+    semantic_scholar_id: ''
+    doi: 10.48550/arxiv.2612.04930
+    arxiv_id: 2612.04930v1
+    openalex_id: https://openalex.org/W7242543129
+  discovery:
+    found_date: '2026-12-14'
+    found_by:
+    - source: arxiv
+      keyword: drone-view geo-localization
+    - source: openalex
+      citation_of: University-1652
+      seed_title: 'University-1652: A Multi-view Multi-source Benchmark for Drone-based Geo-localization'
+    last_seen_date: '2026-12-14'
+  status: parsed
+  verified: false
+  classification:
+    is_cvgl: true
+    is_uav_related: true
+    main_category: fine_pose_localization
+    relevance_score: 0.9
+    tags:
+    - oblique-view
+    - continuous-localization
+    - 2D-map
+    - pose-estimation
+    - heading-estimation
+    - temporal-estimator
+    - monocular-sequences
+    datasets:
+    - ObliqueUAV
+    - MovingDrone
+    possible_leaderboard: false
+    reason: ObliqueLoc performs continuous UAV geo-localization (horizontal position and heading) by aligning oblique-view
+      imagery with a georeferenced 2D map, which is a fine-grained pose localization task in the UAV cross-view geo-localization
+      domain. It introduces the ObliqueUAV benchmark and evaluates on MovingDrone, but does not use the listed known benchmarks.
+    needs_review: false
+    minimax_main_category: fine_pose_localization
+  summary:
+    summary_en: ObliqueLoc addresses continuous geo-localization of oblique-view UAV imagery when the global reference is
+      a georeferenced 2D satellite map without elevation information or a preconstructed 3D model. The method processes monocular
+      sequences in overlapping windows, reconstructs local scene geometry with VGGT, and estimates metric scale and an initial
+      global trajectory by matching UAV imagery to satellite-map crops. It then refines horizontal position and heading through
+      depth-decoupled bearing constraints. An uncertainty-aware temporal estimator connects overlapping windows, guides map
+      searches, validates observations through NIS gating, propagates poses when visual updates are unavailable, and fuses
+      accepted window estimates with an EKF. Experiments use the synthetic MovingDrone benchmark and the newly introduced
+      real-world ObliqueUAV benchmark, which contains 139 trajectories and 145,166 frames with reference poses. On ObliqueUAV,
+      ObliqueLoc reports 100% valid-output coverage and a median horizontal error of 3.386 m. Ablations indicate that metric
+      alignment, bearing refinement, and temporal regulation each contribute to localization performance. The paper also reports
+      limitations in heading accuracy and computational cost.
+    main_category: fine_pose_localization
+    category_confirmed: true
+    classification_reason: The paper estimates metric horizontal position and heading for each frame from oblique UAV imagery
+      and a georeferenced 2D map. It performs fine continuous pose localization rather than coarse place retrieval, although
+      its temporal estimator also provides navigation-oriented state propagation.
+    benchmarks:
+    - MovingDrone
+    - ObliqueUAV
+    main_modules:
+    - Overlapping monocular image-window processing with VGGT-based local geometry reconstruction
+    - Uncertainty-guided UAV-to-satellite image matching using RoMa weights retrained by AerialExtreMatch
+    - Confidence-guided planar similarity alignment for metric scale, rotation, translation, and initial global trajectory
+    - Depth-decoupled horizontal bearing refinement for position and heading
+    - Overlap-based temporal propagation and covariance-guided satellite-map search
+    - NIS-gated observation validation and EKF fusion of map-referenced window estimates
+    reported_results:
+    - On ObliqueUAV, ObliqueLoc achieves 100% valid-output coverage and a 3.386 m median horizontal error.
+    - On ObliqueUAV, the reported position recall values are 5.03% at 1 m, 40.16% at 3 m, and 78.72% at 5 m.
+    - On ObliqueUAV, the reported median yaw error is 2.760 degrees.
+    - On MovingDrone, ObliqueLoc reports 100% coverage, a 0.990 m median position error, and a 0.248-degree median yaw error.
+    - Ablations show that adding bearing refinement and temporal regulation improves position accuracy, recall, and coverage,
+      while heading accuracy does not improve consistently.
+    - The paper reports limitations in heading accuracy and computational cost.
+    leaderboard_metrics: []
+    table_evidence_notes: No leaderboard metrics are included. MovingDrone is not among the repository's already tracked datasets,
+      and ObliqueUAV is newly introduced but is described as publicly released upon publication rather than currently documented
+      here with a public download, repository, or project page. The explicit tables therefore do not satisfy the dataset inclusion
+      rules. Reported values in summary_en come directly from Table I or the abstract and are not treated as verified leaderboard
+      entries.
+    code_url: null
+    needs_review: true
+  automation:
+    last_processed_date: '2026-12-14'
+- id: 7cf0c00a1cb2
+  title: 'Match Before You Merge: Region Evidence as a Spatial Inductive Bias for Cross-View Localization'
+  year: 2026
+  venue: arXiv
+  authors:
+  - Jialang Liu
+  - Tianfang Tong
+  - Le Zhou
+  - Yingmei Wei
+  - Yanming Guo
+  abstract: Satellite-to-UAV object localization uses a box on a satellite image to specify the building to locate in an oblique
+    UAV view. Changes in visible surfaces, scale, and orientation make it difficult to place the box precisely even when the
+    building is correctly identified. We introduce a match-before-merge head that preserves patch-level spatial evidence for
+    center prediction. Each prompted satellite patch first produces a normalized matching distribution over the UAV grid.
+    The head combines these distributions in proportion to each patch's coverage by the query box. Each target-grid location
+    casts a center vote with a learned bounded offset, and the head predicts the box center as the expectation of these votes
+    under the combined distribution. After 2,000 updates, our head reaches 57.40% mean direct-box accuracy (mAcc) on 384 CMA-Loc
+    development queries. This is 8.15 percentage points above a pooled control with the same head capacity and initialization,
+    isolating the effect of aggregation order. Relative to a paired direct-box baseline, our head reaches the same accuracy
+    in approximately one-sixth as many updates, as estimated by interpolation on the strict learning curve, at comparable
+    cost per update. At the final checkpoint, our head improves direct-box mAcc by 1.34 percentage points on the six-city
+    validation set and 1.30 points in a held-out city. On the six-city set, the gain is 0.24 points at an intersection-over-union
+    threshold of 0.50 and 3.72 points at 0.90, showing that the final gains concentrate where precise box placement matters
+    most.
+  publication_date: '2026-11-30'
+  urls:
+    paper: https://doi.org/10.48550/arxiv.2611.40369
+    pdf: ''
+    code: ''
+    project: ''
+  source:
+    semantic_scholar_id: ''
+    doi: 10.48550/arxiv.2611.40369
+    arxiv_id: ''
+    openalex_id: https://openalex.org/W7241941888
+  discovery:
+    found_date: '2026-12-14'
+    found_by:
+    - source: openalex
+      citation_of: University-1652
+      seed_title: 'University-1652: A Multi-view Multi-source Benchmark for Drone-based Geo-localization'
+  status: parsed
+  verified: false
+  classification:
+    is_cvgl: true
+    is_uav_related: true
+    main_category: fine_pose_localization
+    relevance_score: 0.82
+    tags:
+    - satellite-to-UAV
+    - object-level localization
+    - box center prediction
+    - matching head
+    - spatial inductive bias
+    datasets: []
+    possible_leaderboard: false
+    reason: Paper addresses satellite-to-UAV object localization, predicting a precise box center in an oblique UAV view from
+      a satellite query box, which is a fine-grained cross-view localization task. It is UAV-related and cross-view, but uses
+      an internal CMA-Loc development set and six-city validation rather than the listed public benchmarks, so no benchmark
+      datasets are assigned.
+    needs_review: false
+    minimax_main_category: fine_pose_localization
+  summary:
+    summary_en: Satellite-to-UAV object localization aims to identify and precisely position a building specified by a satellite-image
+      box in an oblique UAV view, where viewpoint, scale, orientation, and visible-surface changes can cause inaccurate localization
+      even after correct recognition. The paper proposes a match-before-merge head that preserves patch-level spatial evidence
+      instead of immediately pooling features. Each prompted satellite patch generates a normalized matching distribution
+      over the UAV grid. These distributions are merged according to query-box coverage, and each target-grid cell contributes
+      a learned bounded center offset. The final box center is computed as the expectation of the resulting center votes under
+      the combined distribution. Experiments use 384 CMA-Loc development queries, a six-city validation set, and a held-out
+      city. After 2,000 updates, the method reaches 57.40% mAcc on the development queries, outperforming an equally sized
+      pooled control by 8.15 percentage points. It reportedly attains comparable direct-box accuracy to a paired baseline
+      in about one-sixth of the updates. At the final checkpoint, it improves mAcc by 1.34 points on the six-city validation
+      set and 1.30 points in the held-out city. Its six-city gains are concentrated at the stricter IoU threshold of 0.90.
+    main_category: fine_pose_localization
+    category_confirmed: true
+    classification_reason: 'The task is fine-grained cross-view object localization: a satellite query box specifies a target
+      building whose center must be precisely estimated in an oblique UAV image. The work addresses precise box placement
+      and center prediction rather than only image-level retrieval, global geolocation, navigation, or surveying.'
+    benchmarks:
+    - CMA-Loc development queries
+    - CMA-Loc six-city validation set
+    - CMA-Loc held-out city
+    main_modules:
+    - match-before-merge head
+    - prompted satellite patch processing
+    - normalized patch-to-UAV-grid matching distributions
+    - query-box-coverage-weighted distribution aggregation
+    - learned bounded center-offset voting
+    - expectation-based box-center prediction
+    reported_results:
+    - 57.40% mean direct-box accuracy on 384 CMA-Loc development queries after 2,000 updates
+    - 8.15 percentage points above a pooled control with the same head capacity and initialization
+    - Approximately one-sixth as many updates as a paired direct-box baseline to reach the same accuracy, as estimated by
+      interpolation on the strict learning curve
+    - Final-checkpoint direct-box mAcc improvement of 1.34 percentage points on the CMA-Loc six-city validation set
+    - Final-checkpoint direct-box mAcc improvement of 1.30 points on the CMA-Loc held-out city
+    - Six-city mAcc improvement of 0.24 points at IoU 0.50
+    - Six-city mAcc improvement of 3.72 points at IoU 0.90
+    leaderboard_metrics: []
+    table_evidence_notes: The abstract reports development, six-city validation, and held-out-city results, but the supplied
+      evidence does not expose a complete result table with canonical benchmark names, official split definitions, baseline
+      rows, or values suitable for leaderboard extraction. CMA-Loc is not among the repository's tracked datasets, and the
+      paper text provided does not clearly establish that it is public or open-source with a download, repository, or project
+      page. The pooled-control comparison and paired baseline are controls rather than leaderboard variants, so no leaderboard-ready
+      rows are included. The reported values should be checked against the full paper before manual publication.
+    code_url: null
+    needs_review: true
+  automation:
+    last_processed_date: '2026-12-14'
+- id: ffb364f49abb
+  title: 'KoSim-GL: A Large-Scale Simulation-Based Dataset for UAV Cross-View Geo-Localization in Korean Urban Environments'
+  year: 2026
+  venue: Electronics
+  authors:
+  - Heejin Ahn
+  - C S Lee
+  - S H Lee
+  - Hyeonjoong Wi
+  - Insung Jang
+  - Dong‐Geol Choi
+  abstract: We propose KoSim-GL, a large-scale vision-based geo-localization dataset for drone positioning in GPS-denied environments.
+    Geo-localization estimates a drone’s location by matching drone-view imagery against a geo-referenced satellite image
+    database, offering a reliable alternative to GPS under conditions such as signal jamming, spoofing, or degradation in
+    dense urban canyons. Although this task is challenging due to the domain gap between drone-view and satellite-view imagery,
+    existing benchmarks are built predominantly around urban environments in the United States and China, leaving South Korea
+    largely unrepresented, despite its distinctive landscape in which mountainous terrain coexists with dense high-rise districts
+    and low-rise residential neighborhoods. To address this gap, we introduce KoSim-GL, constructed from drone-view images
+    captured via an AirSim- and ROS-based flight simulator and satellite images collected through the Google Maps Tile API,
+    covering the urban area of Daejeon, South Korea. Its key feature is a multi-view configuration that simultaneously captures
+    five views, one nadir and four oblique, at each flight position across altitudes from 100 m to 600 m, enabling robust
+    localization even in feature-sparse environments where nadir-only matching is prone to fail. In total, KoSim-GL comprises
+    2,450,315 drone images and 1704 satellite images. We further provide systematic comparisons against five existing benchmarks
+    and baseline evaluations of ten representative geo-localization models under single- and multi-view settings. Experimental
+    results show that the multi-view configuration substantially improves localization performance; for example, FSRA improves
+    Recall@1 from 44.08% (single-view) to 65.37% (multi-view), a gain of 21.29 percentage points. The dataset is publicly
+    available.
+  publication_date: '2026-06-19'
+  urls:
+    paper: https://doi.org/10.3390/electronics15122720
+    pdf: ''
+    code: ''
+    project: ''
+  source:
+    semantic_scholar_id: ''
+    doi: 10.3390/electronics15122720
+    arxiv_id: ''
+    openalex_id: https://openalex.org/W7165145298
+  discovery:
+    found_date: '2026-07-14'
+    found_by:
+    - source: openalex
+      keyword: DenseUAV
+    - source: openalex
+      keyword: Game4Loc
+    - source: openalex
+      citation_of: University-1652
+      seed_title: 'University-1652: A Multi-view Multi-source Benchmark for Drone-based Geo-localization'
+    - source: openalex
+      citation_of: SUES-200
+      seed_title: 'SUES-200: A Multi-height Multi-scene Cross-view Image Benchmark Across Drone and Satellite'
+    - source: openalex
+      citation_of: DenseUAV
+      seed_title: Vision-Based UAV Self-Positioning in Low-Altitude Urban Environments
+    - source: openalex
+      citation_of: GTA-UAV
+      seed_title: 'Game4Loc: A UAV Geo-Localization Benchmark from Game Data'
+    last_seen_date: '2026-07-14'
+  status: parsed
+  verified: false
+  classification:
+    is_cvgl: true
+    is_uav_related: true
+    main_category: retrieval
+    relevance_score: 0.95
+    tags:
+    - dataset
+    - simulation
+    - multi-view
+    - drone-view-to-satellite
+    - GPS-denied
+    - benchmark
+    datasets:
+    - KoSim-GL
+    possible_leaderboard: true
+    reason: Introduces KoSim-GL, a large-scale simulated UAV cross-view geo-localization dataset (drone-view vs. satellite
+      imagery) in Daejeon, South Korea, with multi-view (nadir + oblique) configurations and baseline retrieval evaluations
+      of ten geo-localization models; squarely a UAV cross-view geo-localization benchmark paper.
+    needs_review: false
+    minimax_main_category: retrieval
+  dataset_open_source_checks:
+    KoSim-GL:
+      is_open_source: true
+      evidence_url: https://huggingface.co/datasets?search=KoSim-GL
+      reason: A Hugging Face dataset search for 'KoSim-GL' returned one matching dataset entry, 'hhhuugging/KoSim-GL' (updated
+        Oct 14), indicating a public dataset repository exists on Hugging Face. Other sources (DOI page, DuckDuckGo, GitHub,
+        Zenodo) were blocked or returned no usable results, but the Hugging Face listing provides a concrete public data page.
+  summary:
+    summary_en: KoSim-GL addresses vision-based UAV geo-localization in GPS-denied environments, where a drone-view image
+      must be matched to a geo-referenced satellite image despite substantial viewpoint and appearance gaps. Existing benchmarks
+      primarily represent Chinese or Western urban settings and generally lack synchronized multi-view imagery. The paper
+      introduces KoSim-GL, a public simulation-based dataset covering Daejeon, South Korea. Drone imagery was generated with
+      AirSim and ROS 2 using a five-camera platform that captures one nadir and four cardinal oblique views simultaneously
+      at flight altitudes from 100 m to 600 m. Google Maps Tile API imagery was processed into geo-referenced, multi-scale
+      satellite patches. The dataset contains 2,450,315 drone images and 1,704 satellite images across 284 locations, with
+      training and test divisions of 255 and 29 locations. Ten representative localization methods were trained from scratch
+      and evaluated under single-view and multi-view retrieval protocols using Recall@1, Recall@5, Recall@10, and Average
+      Precision, plus an Any-Hit criterion for multi-view evaluation. Results consistently favor multi-view retrieval, especially
+      in feature-sparse scenes. For FSRA, Recall@1 increases from 44.08% to 65.37%, while the All-view configuration reaches
+      65.37% Recall@1 compared with 41.79% for nadir-only and 63.75% for oblique-only retrieval. The study presents KoSim-GL
+      as a benchmark for Korean urban environments while acknowledging its single-region, simulation-only coverage and remaining
+      simulation-to-real gap.
+    main_category: retrieval
+    category_confirmed: true
+    classification_reason: The task explicitly retrieves geo-referenced satellite images from a gallery using drone-view queries.
+      The method evaluates cross-view image-retrieval models with Recall@K and Average Precision, so it is a retrieval benchmark
+      rather than pose regression, unified global-to-local localization, navigation-aided localization, or a survey.
+    benchmarks:
+    - KoSim-GL
+    main_modules:
+    - AirSim and ROS 2-based drone-flight simulation
+    - Five-camera acquisition platform with one nadir and four oblique views
+    - Multi-altitude flight collection from 100 m to 600 m
+    - Google Maps Tile API satellite-map construction and multi-scale patch extraction
+    - GPS-based drone-query to satellite-gallery matching
+    - Single-view and multi-view cross-view image-retrieval protocols
+    - Any-Hit Recall@K evaluation for multi-view localization
+    reported_results:
+    - KoSim-GL contains 2,450,315 drone images and 1,704 satellite images across 284 locations.
+    - The training and test divisions contain 255 and 29 locations, respectively.
+    - FSRA achieves 44.08% Recall@1 in the single-view setting and 65.37% Recall@1 in the multi-view setting.
+    - FSRA multi-view results are 65.37% Recall@1, 95.94% Recall@5, 99.63% Recall@10, and 37.49% AP.
+    - FSRA nadir-only results are 41.79% Recall@1, 88.48% Recall@5, 97.73% Recall@10, and 31.12% AP.
+    - FSRA oblique-only Any-Hit results are 63.75% Recall@1, 95.58% Recall@5, 99.40% Recall@10, and 37.07% AP.
+    - FSRA All-view Any-Hit results are 65.37% Recall@1, 95.94% Recall@5, 99.63% Recall@10, and 37.49% AP.
+    - The paper reports substantial multi-view gains across diverse evaluated models, particularly in feature-sparse environments.
+    leaderboard_metrics:
+    - dataset: KoSim-GL
+      task: UAV-to-satellite cross-view geo-localization retrieval
+      split: test
+      metric: Recall@1
+      method: FSRA
+      value: 65.37%
+      source: Table 3
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Official multi-view benchmark protocol for the newly introduced public KoSim-GL dataset; FSRA is the highest-performing
+        evaluated baseline.
+    - dataset: KoSim-GL
+      task: UAV-to-satellite cross-view geo-localization retrieval
+      split: test
+      metric: Recall@5
+      method: FSRA
+      value: 95.94%
+      source: Table 3
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Official multi-view benchmark protocol; reproduced baseline evaluation.
+    - dataset: KoSim-GL
+      task: UAV-to-satellite cross-view geo-localization retrieval
+      split: test
+      metric: Recall@10
+      method: FSRA
+      value: 99.63%
+      source: Table 3
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Official multi-view benchmark protocol; reproduced baseline evaluation.
+    - dataset: KoSim-GL
+      task: UAV-to-satellite cross-view geo-localization retrieval
+      split: test
+      metric: Average Precision
+      method: FSRA
+      value: 37.49%
+      source: Table 3
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Official multi-view benchmark protocol; reproduced baseline evaluation.
+    table_evidence_notes: KoSim-GL is new but explicitly stated to be publicly available with a GitHub repository, so it is
+      eligible for inclusion. Table 3 provides the canonical overall test results for the official multi-view protocol; FSRA
+      has the highest Recall@1, while DWDR has a slightly higher AP, so only FSRA's main aggregate row is retained as the
+      paper's flagship result. Table 4 is the distinct single-view protocol, and Table 5 is a view-wise analysis rather than
+      the canonical benchmark protocol, so those rows are not added to the leaderboard. All extracted rows remain unverified
+      for manual checking.
+    code_url: https://github.com/ahn-heejin/KoSim-GL.git
+    needs_review: true
+  automation:
+    last_processed_date: '2026-12-14'
+- id: 58e586cea052
+  title: 'Knowing When You Do Not Know: Sequential Map-Anchored Visual Localization for GNSS-Denied UAV Flight'
+  year: 2026
+  venue: arXiv
+  authors:
+  - Yusuf Günel
+  abstract: Matching a downward-looking camera against a pre-loaded satellite map is the standard route to absolute position
+    when GNSS is denied. The recent literature optimises this as a single-image retrieval problem, and the common benchmark
+    is close to saturated. A flying aircraft, however, produces a sequence, and in that setting the larger problem is that
+    many frames cannot be matched at all. We fuse cross-view matching with visual odometry in a particle filter and evaluate
+    on ten real UAV survey flights spanning 406-2572 m altitude, 9-103 km per flight and acquisition dates from 2016 to 2023.
+    On the seven flights whose imagery is usable against the basemap the system holds a median error of 8.4-24.8 m with at
+    least 99.7% of frames localised, while visual odometry alone drifts 2803 m over 74 km. The same machinery gives two further
+    results. The residual rotation of each map match exposes the platform's heading error, so the system can calibrate its
+    own magnetometer deviation without GNSS, cutting odometry drift from 3.795% to 0.865% of distance travelled. The match
+    rate, which can be measured on a planned route before flight, predicts whether the system will work there at all ($ρ=-0.764$
+    against log error, with a threshold near 50%). We also report a negative result. Replacing LoFTR with RoMa raises the
+    match rate on the failing flights from 12-42% to 96-100%, yet makes end-to-end accuracy much worse, because RoMa returns
+    confident correspondences for unrelated imagery. In localization, a matcher earns its place by returning nothing when
+    the imagery does not match.
+  publication_date: '2026-11-27'
+  urls:
+    paper: https://doi.org/10.48550/arxiv.2612.00042
+    pdf: ''
+    code: ''
+    project: ''
+  source:
+    semantic_scholar_id: ''
+    doi: 10.48550/arxiv.2612.00042
+    arxiv_id: ''
+    openalex_id: https://openalex.org/W7242030241
+  discovery:
+    found_date: '2026-12-14'
+    found_by:
+    - source: openalex
+      keyword: UAV-VisLoc
+    - source: openalex
+      citation_of: UAV-VisLoc
+      seed_title: 'UAV-VisLoc: A Large-scale Dataset for UAV Visual Localization'
+    last_seen_date: '2026-12-14'
+  status: parsed
+  verified: false
+  classification:
+    is_cvgl: true
+    is_uav_related: true
+    main_category: navigation_aided
+    relevance_score: 0.9
+    tags:
+    - cross-view-matching
+    - particle-filter
+    - visual-odometry
+    - GNSS-denied
+    - sequential-localization
+    - magnetometer-calibration
+    - match-rate-prediction
+    - negative-result
+    datasets: []
+    possible_leaderboard: false
+    reason: 'The paper performs UAV cross-view geo-localization by matching downward-looking UAV imagery against a pre-loaded
+      satellite basemap, but it is not a single-image retrieval benchmark paper: it fuses cross-view matching with visual
+      odometry in a particle filter for sequential absolute localization during GNSS-denied flight, and evaluates on ten private
+      real UAV survey flights rather than on any of the listed public benchmarks. It also contributes heading/magnetometer
+      self-calibration and a match-rate-based feasibility predictor, plus a negative result on matcher choice (LoFTR vs RoMa).
+      This fits navigation_aided rather than retrieval, and no known benchmark names are used.'
+    needs_review: false
+    minimax_main_category: navigation_aided
+  summary:
+    summary_en: This paper addresses absolute visual localization for GNSS-denied UAV flight when individual downward-looking
+      frames may have no valid match to a pre-loaded satellite map. Rather than treating localization as independent image
+      retrieval, it combines sequential cross-view matching with visual odometry in a particle filter. The system also uses
+      residual map-match rotation to estimate and correct magnetometer-induced heading error and uses the route-level match
+      rate to predict whether localization is feasible before flight. Evaluation uses ten real UAV survey flights acquired
+      between 2016 and 2023, with flight distances of 9–103 km and altitudes of 406–2572 m. On the seven flights with imagery
+      usable against the selected basemap, the complete method localizes at least 99.7% of frames and achieves median errors
+      of 8.4–24.8 m, whereas visual odometry alone drifts 2803 m over 74 km. Magnetometer calibration reduces odometry drift
+      from 3.795% to 0.865% of traveled distance. A negative LoFTR-to-RoMa comparison shows that a higher raw match rate can
+      degrade end-to-end localization because unreliable matches are accepted instead of rejected.
+    main_category: navigation_aided
+    category_confirmed: true
+    classification_reason: The paper develops a GNSS-denied UAV navigation and localization system that anchors sequential
+      visual odometry to satellite-map imagery through cross-view matching and particle-filter fusion. Its emphasis is operational
+      absolute localization, failure detection, and heading calibration for UAV flight, rather than a standalone image-retrieval
+      benchmark or fine pose-estimation protocol.
+    benchmarks:
+    - Ten real UAV survey flights acquired from 2016 to 2023, with seven flights having imagery usable against the basemap
+    main_modules:
+    - Downward-looking camera to pre-loaded satellite-map cross-view matching
+    - Visual odometry
+    - Particle-filter fusion of cross-view matches and odometry
+    - GNSS-free magnetometer-deviation calibration from residual map-match rotation
+    - Pre-flight match-rate prediction for route-level localization feasibility
+    - LoFTR-based matching with rejection of unmatched imagery
+    reported_results:
+    - Across the seven flights with usable imagery, the complete system localizes at least 99.7% of frames and obtains median
+      errors of 8.4–24.8 m.
+    - Visual odometry alone drifts 2803 m over a 74 km flight.
+    - Magnetometer calibration reduces odometry drift from 3.795% to 0.865% of distance traveled.
+    - The measured pre-flight match rate correlates with localization error at rho = -0.764, with a reported feasibility threshold
+      near 50%.
+    - Replacing LoFTR with RoMa increases the match rate on failing flights from 12–42% to 96–100% but makes end-to-end accuracy
+      substantially worse because unrelated imagery receives confident correspondences.
+    leaderboard_metrics: []
+    table_evidence_notes: The supplied evidence contains only arXiv metadata and abstract-level numerical results. It does
+      not provide explicit result tables, dataset names, canonical splits, or leaderboard protocols for any of the repository's
+      tracked benchmarks. The real-flight collection is not identified as a tracked benchmark or clearly documented as a named
+      public dataset with a download or project page, so no leaderboard-ready rows are extracted.
+    code_url: https://github.com/gyusuf/knowing-when-you-do-not-know
+    needs_review: true
+  automation:
+    last_processed_date: '2026-12-14'
+- id: e4fbf9e2ed5b
+  title: 'Image-to-Map Absolute Visual Localization for UAVs: A Review of Advances and Approaches'
+  year: 2026
+  venue: Applied Sciences
+  authors:
+  - Piotr Pawłowski
+  - Zbigniew Piotrowski
+  abstract: This review analyzes image-to-map absolute Visual Localization (ItM AVL), focusing on how onboard imagery is matched
+    to onboard reference maps to recover global position or pose. Representative solutions published since 2014 are examined
+    at the pipeline level and analyzed within a three-axis Design Space covering Viewpoint Assumptions, Computational Approach,
+    and integration with Relative Visual Localization (RVL). The analysis shows that ItM AVL has reached meter-level accuracy
+    in many practical settings, while RVL integration improves trajectory consistency and supports long-range operation. Recent
+    research is dominated by DL-enhanced systems, in which learned image representations, feature extraction, matching, and
+    similarity prediction complement geometric estimation. Hierarchical coarse-to-fine pipelines have emerged as a common
+    design pattern. However, comparison remains limited by custom datasets, heterogeneous experimental conditions, and inconsistent
+    reporting. Future progress should therefore focus on standardized benchmarking, robustness to multiple environmental and
+    appearance variations, multimodal reference data, and hybrid architectures that exploit deep learning primarily for perception
+    while retaining interpretable geometric state estimation.
+  publication_date: '2026-12-04'
+  urls:
+    paper: https://doi.org/10.3390/app162312047
+    pdf: ''
+    code: ''
+    project: ''
+  source:
+    semantic_scholar_id: ''
+    doi: 10.3390/app162312047
+    arxiv_id: ''
+    openalex_id: https://openalex.org/W7242629177
+  discovery:
+    found_date: '2026-12-14'
+    found_by:
+    - source: openalex
+      keyword: UAV satellite homography localization
+    - source: openalex
+      keyword: GNSS-denied UAV visual localization
+    - source: openalex
+      keyword: DenseUAV
+    - source: openalex
+      keyword: UAV-VisLoc
+    - source: openalex
+      keyword: GTA-UAV
+    - source: openalex
+      citation_of: University-1652
+      seed_title: 'University-1652: A Multi-view Multi-source Benchmark for Drone-based Geo-localization'
+    - source: openalex
+      citation_of: SUES-200
+      seed_title: 'SUES-200: A Multi-height Multi-scene Cross-view Image Benchmark Across Drone and Satellite'
+    - source: openalex
+      citation_of: DenseUAV
+      seed_title: Vision-Based UAV Self-Positioning in Low-Altitude Urban Environments
+    last_seen_date: '2026-12-14'
+  status: parsed
+  verified: false
+  classification:
+    is_cvgl: true
+    is_uav_related: true
+    main_category: survey
+    relevance_score: 0.85
+    tags:
+    - survey
+    - image-to-map
+    - absolute-visual-localization
+    - uav
+    - cross-view
+    - deep-learning
+    - relative-visual-localization
+    datasets: []
+    possible_leaderboard: false
+    reason: This is a review paper on image-to-map absolute visual localization for UAVs, which is a cross-view geo-localization
+      problem (onboard imagery matched to reference maps). It is UAV-related and a survey, but it does not introduce a new
+      method or benchmark, and no specific benchmark datasets are named in the abstract.
+    needs_review: false
+    minimax_main_category: survey
+  summary:
+    summary_en: 'This paper reviews image-to-map absolute visual localization (ItM AVL) for UAVs, where onboard imagery is
+      matched with a georeferenced map to recover global position or camera pose, particularly for GNSS-denied navigation.
+      The surveyed pipelines combine template matching, image retrieval, feature-based registration, geometric pose estimation,
+      and deep-learning-enhanced representations or matching. The review organizes methods along three design axes: viewpoint
+      assumptions, computational approach, and integration with relative visual localization. Typical architectures use hierarchical
+      coarse-to-fine localization, with global retrieval for candidate selection followed by local matching, registration,
+      and optional pose refinement. Relative visual localization is integrated through Kalman filtering, particle filtering,
+      factor graphs, or trajectory-level optimization to improve consistency and support long-range operation. The review
+      analyzes 43 representative solutions published since 2014, using literature from IEEE Xplore, Google Scholar, and other
+      sources. It discusses public datasets and benchmarks including University-1652, SUES-200, DenseUAV, UAV-VisLoc, Trim-UAV-VisLoc,
+      AerialVL, UAVD4L, OrthoLoC, MovingDrone, and AnyVisLoc. Reported evidence indicates meter-level localization in many
+      practical settings, while errors generally increase for oblique views, long trajectories, low-texture terrain, and substantial
+      appearance changes. The review concludes that standardized benchmarks, multimodal references, robustness, onboard efficiency,
+      and hybrid deep-learning/geometric pipelines remain key challenges.'
+    main_category: survey
+    category_confirmed: true
+    classification_reason: The paper explicitly identifies itself as a review and provides a structured, criteria-based analysis
+      of 43 published ItM AVL solutions rather than introducing a single new localization method.
+    benchmarks:
+    - University-1652
+    - SUES-200
+    - DenseUAV
+    - UAV-VisLoc
+    - Trim-UAV-VisLoc
+    - AerialVL
+    - UAVD4L
+    - OrthoLoC
+    - MovingDrone
+    - AnyVisLoc
+    - SatLoc
+    - OffNadirLoc
+    - UL14
+    main_modules:
+    - Global content-based image retrieval for coarse localization
+    - Hierarchical coarse-to-fine localization
+    - Photometric and template-based matching
+    - Feature-based 2D image registration
+    - Deep learned feature detection, description, and matching
+    - Learned global descriptors and similarity prediction
+    - 2D-3D matching with DEMs, DSMs, or 3D reference models
+    - Camera pose estimation using PnP and space resection
+    - Deep transformation or camera-pose regression
+    - Relative visual localization through VBO, VO, or VIO
+    - Kalman and extended Kalman filtering
+    - Monte Carlo and point-mass filtering
+    - Factor-graph and trajectory-level MAP optimization
+    reported_results:
+    - The review reports that ItM AVL has reached meter-level accuracy in many practical settings.
+    - Integrating relative visual localization is reported to improve trajectory consistency and support long-range operation.
+    - Reviewed evidence includes approximately 6-8 m errors for learning-free AVL-only real-flight systems, sub-meter horizontal
+      control-point accuracy with high-resolution reference imagery, and reductions from 7.41 m to 3.76 m and from 141.8 m
+      to 36.0 m in two cited RVL/AVL fusion studies.
+    - The paper states that errors typically increase to tens of meters for longer or higher-altitude flights, oblique views,
+      seasonal changes, and low-texture terrain.
+    - Most reviewed systems were evaluated offline; reported update rates span below 1 Hz to more than 20 Hz, while only a
+      few demonstrations included onboard operation.
+    leaderboard_metrics: []
+    table_evidence_notes: The paper contains a large comparative table summarizing heterogeneous reviewed methods rather than
+      a unified leaderboard for one flagship method. Results are drawn from 43 publications with different datasets, splits,
+      metrics, platforms, and protocols. The paper's own contribution is the review, not a flagship localization model. Although
+      explicit results are reported for tracked datasets such as University-1652, SUES-200, DenseUAV, GTA-UAV, UAV-VisLoc,
+      and Trim-UAV-VisLoc, those rows belong to surveyed external methods and are not presented as this paper's official main-method
+      benchmark protocol. Therefore no leaderboard rows are extracted. The availability and public/open-source status of every
+      named dataset or download link is also not consistently established in the supplied text.
+    code_url: null
+    needs_review: true
+  automation:
+    last_processed_date: '2026-12-14'
+- id: 9a0d34c21cd9
+  title: 'Diagnose, Then Correct: Training-Free Post-Processing for Cross-View Geo-Localization'
+  year: 2026
+  venue: arXiv
+  authors:
+  - Yehong Jiang
+  - Wilson Cao
+  abstract: Cross-view geo-localization estimates location by matching drone images to satellite maps. We show that training-free
+    post-processing recovers substantial retrieval accuracy from frozen, task-trained encoders. Guided by descriptor measurements,
+    GeoLIFT uses the established corrections of principal component analysis whitening to reweight the feature metric, multi-view
+    averaging to stabilize the query descriptor, and Sinkhorn normalization to rebalance gallery scores. Matched validation-selected
+    single-image ablations with frozen Sample4Geo on University-1652 show that whitening and Sinkhorn jointly recover 150
+    matches that neither recovers alone. One setting selected using held-out SUES-200 training-location correspondences improves
+    Recall@1 for single-image queries scored in batches by 5.3 to 12.1 percentage points over raw cosine retrieval across
+    four altitudes, with whitening accounting for most of this SUES-200 single-image gain, and also improves University-1652
+    retrieval. In an exploratory comparison using 54 candidate views per known building, whitening and mean fusion on MobileGeo
+    features achieve 97.57% Recall@1 versus 97.15% for its published information-based view selection and weighting, with
+    independent-query scoring. Whitening also improves real-flight localization, and controlled building visits show that
+    queries from previously visited locations can improve scoring of subsequent queries.
+  publication_date: '2026-11-30'
+  urls:
+    paper: https://doi.org/10.48550/arxiv.2611.40191
+    pdf: ''
+    code: ''
+    project: ''
+  source:
+    semantic_scholar_id: ''
+    doi: 10.48550/arxiv.2611.40191
+    arxiv_id: ''
+    openalex_id: https://openalex.org/W7242007293
+  discovery:
+    found_date: '2026-12-14'
+    found_by:
+    - source: openalex
+      keyword: UAV-VisLoc
+    - source: openalex
+      citation_of: University-1652
+      seed_title: 'University-1652: A Multi-view Multi-source Benchmark for Drone-based Geo-localization'
+    - source: openalex
+      citation_of: SUES-200
+      seed_title: 'SUES-200: A Multi-height Multi-scene Cross-view Image Benchmark Across Drone and Satellite'
+    - source: openalex
+      citation_of: UAV-VisLoc
+      seed_title: 'UAV-VisLoc: A Large-scale Dataset for UAV Visual Localization'
+    last_seen_date: '2026-12-14'
+  status: parsed
+  verified: false
+  classification:
+    is_cvgl: true
+    is_uav_related: true
+    main_category: retrieval
+    relevance_score: 0.95
+    tags:
+    - training-free
+    - post-processing
+    - whitening
+    - sinkhorn
+    - multi-view
+    - feature-metric
+    - frozen-encoders
+    datasets:
+    - University-1652
+    - SUES-200
+    possible_leaderboard: false
+    reason: Paper addresses UAV-to-satellite cross-view geo-localization via training-free post-processing (PCA whitening,
+      multi-view averaging, Sinkhorn) on frozen encoders, evaluated on University-1652 and SUES-200. It is a retrieval-focused
+      method, not a new benchmark or leaderboard submission.
+    needs_review: false
+    minimax_main_category: retrieval
+  summary:
+    summary_en: Cross-view geo-localization seeks to localize drone imagery by retrieving corresponding satellite-map locations,
+      but frozen task-trained descriptors can suffer from unbalanced feature dimensions and gallery-score distributions. This
+      paper presents GeoLIFT, a training-free post-processing framework that diagnoses descriptor deficiencies and corrects
+      them without updating the image encoder. Its main components are principal component analysis whitening to reweight
+      the feature metric, multi-view averaging to produce a more stable query descriptor, and Sinkhorn normalization to balance
+      gallery scores. Experiments use University-1652 and SUES-200, with Sample4Geo as the frozen encoder; MobileGeo features
+      and real-flight localization are also evaluated. On University-1652, validation-selected single-image experiments with
+      frozen Sample4Geo show that whitening and Sinkhorn jointly recover 150 matches that neither correction recovers individually.
+      A selected SUES-200 configuration improves single-image Recall@1 over raw cosine retrieval by 5.3 to 12.1 percentage
+      points across four altitudes, with whitening providing most of the gain. In an exploratory 54-view comparison, whitening
+      plus mean fusion achieves 97.57% Recall@1 on MobileGeo features versus 97.15% for published information-based selection
+      and weighting. The approach also improves real-flight localization, while previously visited locations can assist subsequent
+      queries.
+    main_category: retrieval
+    category_confirmed: true
+    classification_reason: 'The paper directly addresses cross-view geo-localization as an image-retrieval problem: drone
+      queries are matched against a gallery of satellite-map locations, and the proposed method corrects the resulting feature
+      similarities and gallery-score ranking without retraining the encoder.'
+    benchmarks:
+    - University-1652
+    - SUES-200
+    main_modules:
+    - Principal component analysis whitening for feature-metric reweighting
+    - Multi-view query averaging for descriptor stabilization
+    - Sinkhorn normalization for gallery-score rebalancing
+    - Training-free post-processing with frozen task-trained encoders
+    reported_results:
+    - On University-1652, validation-selected single-image ablations with frozen Sample4Geo show that whitening and Sinkhorn
+      jointly recover 150 matches that neither recovers alone.
+    - On SUES-200, a selected configuration improves single-image Recall@1 over raw cosine retrieval by 5.3 to 12.1 percentage
+      points across four altitudes.
+    - On SUES-200, whitening accounts for most of the reported single-image retrieval gain.
+    - A selected SUES-200 configuration also improves University-1652 retrieval.
+    - In an exploratory comparison using 54 candidate views per known building, whitening and mean fusion on MobileGeo features
+      achieve 97.57% Recall@1 versus 97.15% for the published information-based view selection and weighting method.
+    - Whitening improves real-flight localization.
+    - Controlled building visits indicate that queries from previously visited locations can improve scoring of subsequent
+      queries.
+    leaderboard_metrics:
+    - dataset: SUES-200
+      task: Cross-view geo-localization
+      split: Single-image queries scored in batches
+      metric: Recall@1
+      method: GeoLIFT
+      value: 5.3-12.1 percentage-point improvement over raw cosine retrieval across four altitudes
+      source: Abstract and full-paper text; no individual table value provided in the supplied evidence
+      official_or_reproduced: reproduced
+      verified: false
+      notes: The abstract explicitly reports the improvement range, but the supplied table evidence does not expose the corresponding
+        result table, exact per-altitude values, selected configuration, or whether this range has an official leaderboard
+        comparator.
+    - dataset: SUES-200
+      task: Cross-view geo-localization
+      split: 54 candidate views per known building; independent-query scoring
+      metric: Recall@1
+      method: Whitening and mean fusion on MobileGeo features
+      value: 97.57%
+      source: Abstract and full-paper text; no result table supplied
+      official_or_reproduced: reproduced
+      verified: false
+      notes: This is described as an exploratory comparison rather than the main benchmark protocol. The comparator, published
+        information-based view selection and weighting method, achieves 97.15%.
+    - dataset: SUES-200
+      task: Cross-view geo-localization
+      split: 54 candidate views per known building; independent-query scoring
+      metric: Recall@1
+      method: Published information-based view selection and weighting
+      value: 97.15%
+      source: Abstract and full-paper text; no result table supplied
+      official_or_reproduced: reproduced
+      verified: false
+      notes: Comparator value from an exploratory 54-candidate-view experiment, not necessarily the canonical SUES-200 leaderboard
+        protocol.
+    table_evidence_notes: The paper is classified as retrieval because its central objective is matching drone queries to
+      satellite-map gallery entries. The supplied table evidence contains only arXiv metadata rather than experimental tables.
+      University-1652 evidence reports that whitening and Sinkhorn jointly recover 150 matches, but this is an ablation outcome
+      and lacks a clearly identifiable canonical aggregate metric row, so no leaderboard value was extracted. The SUES-200
+      values come from the abstract; the 54-view result is explicitly exploratory and the improvement range does not identify
+      exact absolute Recall@1 values. All extracted rows are therefore unverified and require manual checking against the
+      full tables.
+    code_url: null
+    needs_review: true
+  automation:
+    last_processed_date: '2026-12-14'
+- id: c449c7026c92
+  title: Cross-view visual positioning of unmanned aerial vehicle based on the hierarchical feature guided fusion pyramid
+    network
+  year: 2026
+  venue: Engineering Applications of Artificial Intelligence
+  authors:
+  - Bolong Yu
+  - Xuexian Geng
+  - Zhixiang Fang
+  - Shengwu Xiong
+  - Jiaming Qin
+  abstract: ''
+  publication_date: '2026-06-25'
+  urls:
+    paper: https://doi.org/10.1016/j.engappai.2026.115520
+    pdf: ''
+    code: ''
+    project: ''
+  source:
+    semantic_scholar_id: ''
+    doi: 10.1016/j.engappai.2026.115520
+    arxiv_id: ''
+    openalex_id: https://openalex.org/W7165892440
+  discovery:
+    found_date: '2026-07-14'
+    found_by:
+    - source: openalex
+      citation_of: SUES-200
+      seed_title: 'SUES-200: A Multi-height Multi-scene Cross-view Image Benchmark Across Drone and Satellite'
+    - source: openalex
+      citation_of: DenseUAV
+      seed_title: Vision-Based UAV Self-Positioning in Low-Altitude Urban Environments
+    - source: openalex
+      citation_of: GTA-UAV
+      seed_title: 'Game4Loc: A UAV Geo-Localization Benchmark from Game Data'
+    last_seen_date: '2026-07-14'
+  status: parsed
+  verified: false
+  classification:
+    is_cvgl: true
+    is_uav_related: true
+    main_category: retrieval
+    relevance_score: 0.85
+    tags:
+    - cross-view
+    - uav
+    - feature-fusion
+    - pyramid-network
+    - hierarchical-fusion
+    datasets: []
+    possible_leaderboard: false
+    reason: Title indicates cross-view visual positioning for UAVs using a hierarchical feature guided fusion pyramid network,
+      which is a cross-view geo-localization retrieval-style approach; abstract is empty so datasets and exact task framing
+      cannot be confirmed.
+    needs_review: true
+    minimax_main_category: retrieval
+  summary:
+    summary_en: This paper addresses cross-view visual positioning for unmanned aerial vehicles, where an image captured from
+      one viewpoint must be matched against imagery observed from a substantially different viewpoint. The proposed hierarchical
+      feature guided fusion pyramid network is designed to combine multiscale and hierarchically organized visual features
+      for robust cross-view representation and matching. The supplied materials contain the title and publication information
+      but no abstract, full-paper text, dataset names, implementation details, or explicit result tables. Consequently, the
+      technical components beyond the hierarchy-guided feature-fusion pyramid concept cannot be verified, and no experimental
+      effects or benchmark performance can be stated reliably. The available title and venue information are consistent with
+      a retrieval-oriented cross-view geo-localization method, but the missing methodological and experimental evidence prevents
+      a stronger content reconstruction.
+    main_category: retrieval
+    category_confirmed: false
+    classification_reason: The title explicitly concerns cross-view visual positioning for UAVs and describes a feature-guided
+      fusion pyramid network, which is most consistent with image-retrieval-based geo-localization. However, no abstract or
+      full-paper text is provided to verify the retrieval formulation, localization granularity, evaluation protocol, or claimed
+      performance.
+    benchmarks: []
+    main_modules:
+    - Hierarchical feature guided fusion pyramid network
+    reported_results: []
+    leaderboard_metrics: []
+    table_evidence_notes: No abstract, full-paper text, tables, dataset names, metric values, or method-result rows were supplied.
+      Therefore, no leaderboard metrics can be extracted or verified. The repository's known benchmark list cannot be treated
+      as evidence that this paper evaluated any particular dataset.
+    code_url: null
+    needs_review: true
+  automation:
+    last_processed_date: '2026-12-14'
+- id: 49c939a876b8
+  title: 'ContinuLoc: Continuous Pose Inference over Neural Fields for UAV Geo-Localization'
+  year: 2026
+  venue: arXiv
+  authors:
+  - Weikun Zhou
+  - Jinliang Lin
+  - Yu Zang
+  - Lin Xie
+  - Haiqing Fu
+  - Sheng Ao
+  - Shangshu Yu
+  - Zhiming Luo
+  - Cheng Wang
+  abstract: 'Cross-view UAV geo-localization involves three design choices: how to represent the UAV observation, how to represent
+    the geo-referenced map, and how to infer pose from their interaction. The dominant paradigm organizes the map as a discretized
+    2DoF candidate library, coupling map representation to pose inference and thus bounding spatial localization precision
+    by candidate sampling resolution. We decouple map representation from pose inference by encoding the geo-referenced map
+    as a continuously queryable semantic neural field, enabling localization to be formulated as explicit optimization over
+    a continuous 4DoF pose space parameterized by 2D ground position, in-plane heading, and viewing scale. Pose hypotheses
+    are evaluated on demand using global descriptors in a shared semantic feature space, bypassing the sampling bottleneck
+    of retrieval. We learn 4DoF pose-sensitive visual representations under full 4DoF supervision provided by ContinuScenes,
+    a multi-city benchmark with dense near-nadir UAV imagery and complete pose annotations. Inference proceeds hierarchically,
+    progressing from broad pose-space coverage to adaptive concentration on high-compatibility regions. Experiments demonstrate
+    substantial gains over representative localization paradigms under progressively stricter 4DoF accuracy criteria. Code
+    is available at https://github.com/ZhouWeikun/ContinuLoc/'
+  publication_date: '2026-11-22'
+  urls:
+    paper: https://doi.org/10.48550/arxiv.2611.29276
+    pdf: ''
+    code: ''
+    project: ''
+  source:
+    semantic_scholar_id: ''
+    doi: 10.48550/arxiv.2611.29276
+    arxiv_id: ''
+    openalex_id: https://openalex.org/W7239354599
+  discovery:
+    found_date: '2026-12-14'
+    found_by:
+    - source: openalex
+      keyword: DenseUAV
+    - source: openalex
+      keyword: UAV-VisLoc
+    - source: openalex
+      keyword: GTA-UAV
+    - source: openalex
+      keyword: Game4Loc
+    - source: openalex
+      citation_of: University-1652
+      seed_title: 'University-1652: A Multi-view Multi-source Benchmark for Drone-based Geo-localization'
+    - source: openalex
+      citation_of: SUES-200
+      seed_title: 'SUES-200: A Multi-height Multi-scene Cross-view Image Benchmark Across Drone and Satellite'
+    - source: openalex
+      citation_of: DenseUAV
+      seed_title: Vision-Based UAV Self-Positioning in Low-Altitude Urban Environments
+    - source: openalex
+      citation_of: UAV-VisLoc
+      seed_title: 'UAV-VisLoc: A Large-scale Dataset for UAV Visual Localization'
+    - source: openalex
+      citation_of: GTA-UAV
+      seed_title: 'Game4Loc: A UAV Geo-Localization Benchmark from Game Data'
+    last_seen_date: '2026-12-14'
+  status: parsed
+  verified: false
+  classification:
+    is_cvgl: true
+    is_uav_related: true
+    main_category: fine_pose_localization
+    relevance_score: 0.95
+    tags:
+    - uav
+    - cross-view
+    - continuous-pose
+    - neural-field
+    - 4dof
+    - pose-optimization
+    - semantic-feature-space
+    datasets:
+    - ContinuScenes
+    possible_leaderboard: false
+    reason: Paper addresses UAV cross-view geo-localization by decoupling map representation from pose inference, using a
+      continuous semantic neural field to optimize 4DoF pose (2D position, heading, scale). It introduces a new benchmark
+      (ContinuScenes) not in the known list and reports gains over retrieval-based paradigms under stricter 4DoF accuracy
+      criteria, fitting fine_pose_localization.
+    needs_review: false
+    minimax_main_category: fine_pose_localization
+  summary:
+    summary_en: ContinuLoc addresses cross-view UAV geo-localization with fine-grained continuous 4DoF pose estimation rather
+      than retrieval over a discretized 2DoF candidate library. Its technical design decouples map representation from pose
+      inference by representing the geo-referenced map as a continuously queryable semantic neural field. The UAV observation
+      and map are encoded through global descriptors in a shared semantic feature space, allowing pose hypotheses to be evaluated
+      on demand. Inference explicitly optimizes a continuous pose comprising 2D ground position, in-plane heading, and viewing
+      scale, using a hierarchical strategy that first covers broad pose space and then concentrates adaptively on high-compatibility
+      regions. The method learns pose-sensitive visual representations with full 4DoF supervision from ContinuScenes, a multi-city
+      benchmark containing dense near-nadir UAV imagery and complete pose annotations. The abstract states that experiments
+      show substantial gains over representative localization paradigms under progressively stricter 4DoF accuracy criteria,
+      but the provided evidence contains no explicit result tables or numerical metric values. The paper lists CVPR-style
+      categorization metadata, while its comments state acceptance to NeurIPS 2026.
+    main_category: fine_pose_localization
+    category_confirmed: true
+    classification_reason: The paper explicitly estimates continuous 4DoF UAV pose, including ground position, heading, and
+      viewing scale, through optimization over a neural-field map. Although it also resembles cross-view retrieval, its central
+      contribution is fine pose inference and localization rather than global place matching.
+    benchmarks:
+    - ContinuScenes
+    main_modules:
+    - Continuously queryable semantic neural field for the geo-referenced map
+    - Global visual descriptors in a shared semantic feature space
+    - 4DoF pose-sensitive visual representation learning
+    - Continuous optimization over 2D ground position, in-plane heading, and viewing scale
+    - Hierarchical coarse-to-fine pose-space search and adaptive refinement
+    reported_results:
+    - The abstract reports substantial gains over representative localization paradigms under progressively stricter 4DoF
+      accuracy criteria.
+    - No explicit numerical results or complete result tables are available in the supplied evidence.
+    leaderboard_metrics: []
+    table_evidence_notes: The supplied evidence includes only bibliographic metadata and the abstract, not an explicit experimental
+      result table. ContinuScenes is described as a benchmark with complete pose annotations, but the text does not establish
+      that it is publicly downloadable or provide a leaderboard protocol, so no leaderboard-ready metrics can be extracted.
+      All tracked benchmark names have no reported metric rows in the provided evidence.
+    code_url: https://github.com/ZhouWeikun/ContinuLoc/
+    needs_review: false
+  automation:
+    last_processed_date: '2026-12-14'
+- id: 004492f2afd3
+  title: Adaptive position-aware mamba network with dynamic hard-negative mining for cross-view UAV–satellite image retrieval
+  year: 2026
+  venue: Signal Image and Video Processing
+  authors:
+  - Xiaobing Kuang
+  - Pei Liu
+  - Kehao Wang
+  - Hui Cao
+  abstract: ''
+  publication_date: '2026-12-07'
+  urls:
+    paper: https://doi.org/10.1007/s11760-026-05959-2
+    pdf: ''
+    code: ''
+    project: ''
+  source:
+    semantic_scholar_id: ''
+    doi: 10.1007/s11760-026-05959-2
+    arxiv_id: ''
+    openalex_id: https://openalex.org/W7247763007
+  discovery:
+    found_date: '2026-12-14'
+    found_by:
+    - source: openalex
+      keyword: GNSS-denied UAV visual localization
+    - source: openalex
+      citation_of: University-1652
+      seed_title: 'University-1652: A Multi-view Multi-source Benchmark for Drone-based Geo-localization'
+    - source: openalex
+      citation_of: SUES-200
+      seed_title: 'SUES-200: A Multi-height Multi-scene Cross-view Image Benchmark Across Drone and Satellite'
+    last_seen_date: '2026-12-14'
+  status: parsed
+  verified: false
+  classification:
+    is_cvgl: true
+    is_uav_related: true
+    main_category: retrieval
+    relevance_score: 0.9
+    tags:
+    - cross-view-retrieval
+    - UAV-satellite
+    - mamba
+    - hard-negative-mining
+    - position-aware
+    datasets: []
+    possible_leaderboard: false
+    reason: Title explicitly describes cross-view UAV-satellite image retrieval with a Mamba-based position-aware network
+      and dynamic hard-negative mining, which is a UAV cross-view geo-localization retrieval task. Abstract is empty, so benchmark
+      datasets and leaderboard status cannot be confirmed.
+    needs_review: true
+    minimax_main_category: retrieval
+  summary:
+    summary_en: This paper addresses cross-view UAV–satellite image retrieval, where a query captured by a UAV must be matched
+      against geographically corresponding satellite imagery despite large viewpoint, scale, and appearance changes. The proposed
+      adaptive position-aware Mamba network combines a Mamba-based visual representation with position-aware adaptation, while
+      dynamic hard-negative mining selects challenging satellite candidates during training to improve discrimination. The
+      study targets the UAV cross-view geo-localization benchmark setting and should be categorized as retrieval. However,
+      the provided abstract contains no dataset names, benchmark protocols, quantitative results, implementation details,
+      or code link, so the evaluated datasets and reported performance cannot be verified. Consequently, no leaderboard-ready
+      metrics are extracted. The title and venue indicate a retrieval-focused contribution, but its empirical effectiveness
+      and reproducibility remain unclear without the full paper.
+    main_category: retrieval
+    category_confirmed: true
+    classification_reason: The title explicitly identifies UAV–satellite image retrieval, and the dynamic hard-negative mining
+      component is designed to improve cross-view candidate discrimination, which is characteristic of retrieval rather than
+      direct fine-pose localization or navigation.
+    benchmarks: []
+    main_modules:
+    - Mamba-based image feature extraction
+    - Adaptive position-aware modeling
+    - Dynamic hard-negative mining
+    reported_results: []
+    leaderboard_metrics: []
+    table_evidence_notes: No abstract text, full-paper text, result table, dataset statement, metric, numerical value, or
+      source evidence was provided. The paper's flagship method cannot be tied to any tracked benchmark protocol, so all leaderboard
+      entries have been omitted.
+    code_url: null
+    needs_review: true
+  automation:
+    last_processed_date: '2026-12-14'
+- id: b8679b6491e9
+  title: 'ARMS: anchor-guided ROI matching via spatiotemporal consistency for UAV geo-localization'
+  year: 2026
+  venue: Geo-spatial Information Science
+  authors:
+  - Chang Liu
+  - Xuefeng Guan
+  - Xu Li
+  - Yuhang Yang
+  - Rui Qi
+  - Zhe Tang
+  - Huayi Wu
+  abstract: Unmanned aerial vehicle (UAV) visual geo-localization estimates the geographic positions of observed objects by
+    establishing cross-view correspondences between UAV imagery and geo-referenced orthophoto maps. In oblique road-inspection
+    scenes, reliable correspondences on road regions are often sparse and spatially imbalanced, weakening the geometric constraints
+    required for accurate homography estimation. In video sequences, temporally varying match quality and structured outliers
+    further degrade geometric stability, causing frame-to-frame jitter and drift accumulation. To address these challenges,
+    this paper proposes ARMS, an anchor-guided region-of-interest (ROI) matching framework for UAV geo-localization with spatiotemporal
+    consistency. ARMS constructs an orthophoto-side structural anchor library that provides reusable spatial priors on stable
+    road structures. Under a coarse geometric prior, retrieved anchors guide ROI selection for local correspondence estimation
+    with consistency checking, improving both inlier reliability and spatial distribution on road regions. ARMS enforces temporal
+    consistency through reliability-weighted Lie-domain fusion of the current map observation and a one-step propagated homography.
+    The fused estimate is regularized toward the propagated geometry before recursive update, reducing frame-to-frame fluctuations
+    and drift accumulation. Experiments on RoadLoc show that ARMS achieves a root mean square error (RMSE) of 7.90 px and
+    reduces RMSE by 87.9% compared with EfficientLoFTR. Further ablation and robustness experiments verify the effectiveness
+    of anchor-guided spatial matching and temporally regularized homography estimation, with stable localization under moderate
+    anchor loss and imaging degradation.
+  publication_date: '2026-11-26'
+  urls:
+    paper: https://doi.org/10.1080/10095020.2026.2765123
+    pdf: ''
+    code: ''
+    project: ''
+  source:
+    semantic_scholar_id: ''
+    doi: 10.1080/10095020.2026.2765123
+    arxiv_id: ''
+    openalex_id: https://openalex.org/W7240056359
+  discovery:
+    found_date: '2026-12-14'
+    found_by:
+    - source: openalex
+      citation_of: UAV-VisLoc
+      seed_title: 'UAV-VisLoc: A Large-scale Dataset for UAV Visual Localization'
+  status: parsed
+  verified: false
+  classification:
+    is_cvgl: true
+    is_uav_related: true
+    main_category: fine_pose_localization
+    relevance_score: 0.9
+    tags:
+    - uav
+    - cross-view
+    - homography
+    - roi-matching
+    - temporal-consistency
+    - video-geolocalization
+    datasets:
+    - RoadLoc
+    possible_leaderboard: false
+    reason: The paper addresses UAV visual geo-localization by matching UAV imagery to geo-referenced orthophoto maps and
+      estimating homography/pose, which is cross-view geo-localization with fine pose estimation rather than image retrieval.
+      It introduces a new benchmark (RoadLoc) not in the known list, so no leaderboard mapping is possible.
+    needs_review: false
+    minimax_main_category: fine_pose_localization
+  summary:
+    summary_en: This paper addresses UAV visual geo-localization in oblique road-inspection video sequences, where reliable
+      cross-view matches between UAV images and geo-referenced orthophotos are sparse, spatially imbalanced, and temporally
+      variable. These issues weaken geometric constraints, destabilize homography estimation, and cause frame-to-frame jitter
+      and cumulative drift. ARMS introduces an anchor-guided region-of-interest matching framework. It first builds a structural
+      anchor library from stable road features in orthophotos. Under a coarse geometric prior, retrieved anchors guide ROI
+      selection for local correspondence matching, with consistency checks intended to improve the reliability and spatial
+      distribution of inliers. The framework then performs reliability-weighted Lie-domain fusion of the current map-based
+      observation and a one-step propagated homography. Regularizing the fused estimate toward the propagated geometry supports
+      recursive temporal updating while reducing localization fluctuations and drift. Experiments use the RoadLoc benchmark.
+      The abstract reports an RMSE of 7.90 pixels and an 87.9% RMSE reduction relative to EfficientLoFTR. Ablation and robustness
+      analyses further examine anchor-guided matching, temporal regularization, moderate anchor loss, and imaging degradation.
+    main_category: fine_pose_localization
+    category_confirmed: true
+    classification_reason: ARMS estimates camera or viewpoint localization by matching UAV observations to geo-referenced
+      orthophotos and refining homography using spatial anchors and temporal propagation. Its focus is precise geometric localization
+      in a known map rather than broad place retrieval or a unified global-to-local system.
+    benchmarks:
+    - RoadLoc
+    main_modules:
+    - Orthophoto-side structural anchor library
+    - Coarse geometric-prior-based anchor retrieval
+    - Anchor-guided ROI selection
+    - Local cross-view correspondence estimation with consistency checking
+    - Reliability-weighted Lie-domain homography fusion
+    - Propagated-geometry regularization for recursive temporal updating
+    reported_results:
+    - 'RoadLoc: ARMS achieves an RMSE of 7.90 pixels.'
+    - 'RoadLoc: ARMS reduces RMSE by 87.9% compared with EfficientLoFTR.'
+    - Ablation and robustness experiments support the effects of anchor-guided spatial matching and temporally regularized
+      homography estimation.
+    - The reported method remains stable under moderate anchor loss and imaging degradation.
+    leaderboard_metrics: []
+    table_evidence_notes: RoadLoc is the only benchmark identified in the abstract, but it is not included in the repository's
+      known leaderboard dataset list. The paper also does not provide evidence that RoadLoc is newly introduced as public
+      or open source with a download, repository, or project page. Therefore, no leaderboard-ready metric is extracted. The
+      reported 7.90-pixel RMSE and 87.9% reduction appear only in abstract prose rather than an explicit result table, and
+      the available evidence does not establish the complete benchmark protocol or whether the comparison represents the official
+      canonical aggregate.
+    code_url: null
+    needs_review: true
+  automation:
+    last_processed_date: '2026-12-14'
+- id: e47614d39dbe
+  title: 'A comprehensive survey of cross-view geolocalization for autonomous navigation: Approaches, challenges, and recent
+    advances'
+  year: 2026
+  venue: Robotics and Autonomous Systems
+  authors:
+  - Mohammad R. Behnia
+  - Parham Mohsenzadeh Kebria
+  abstract: Cross-view geolocalization aims to determine the geographic location of a query image by matching it with reference
+    imagery from drastically different viewpoints, such as ground-to-aerial or ground-to-satellite. This capability is increasingly
+    vital for autonomous navigation, robotics, and disaster response, yet remains challenging due to viewpoint gaps, environmental
+    variability, and limited labeled data. Although prior surveys have summarized early developments, the rapid emergence
+    of deep learning techniques, new datasets, and multimodal fusion strategies demands updated synthesis. This paper presents
+    a comprehensive review of cross-view image-based geolocalization and navigation, bridging classical handcrafted approaches
+    with the latest deep architectures and feature enhancement methods. We categorize model designs, compare their performance
+    on widely used benchmarks, and highlight insights from recent evaluations. Beyond summarizing current progress, we identify
+    persistent challenges, such as generalization to unseen domains, robustness to adverse conditions, and scalability to
+    real-time applications, and propose future research directions. This survey serves as a reference for advancing reliable
+    and scalable cross-view geolocalization systems in next-generation autonomous and robotic platforms.
+  publication_date: '2026-11-21'
+  urls:
+    paper: https://doi.org/10.1016/j.robot.2026.105863
+    pdf: ''
+    code: ''
+    project: ''
+  source:
+    semantic_scholar_id: ''
+    doi: 10.1016/j.robot.2026.105863
+    arxiv_id: ''
+    openalex_id: https://openalex.org/W7237365245
+  discovery:
+    found_date: '2026-12-14'
+    found_by:
+    - source: openalex
+      keyword: UAV-GeoLoc
+    - source: openalex
+      citation_of: University-1652
+      seed_title: 'University-1652: A Multi-view Multi-source Benchmark for Drone-based Geo-localization'
+    - source: openalex
+      citation_of: SUES-200
+      seed_title: 'SUES-200: A Multi-height Multi-scene Cross-view Image Benchmark Across Drone and Satellite'
+    last_seen_date: '2026-12-14'
+  status: parsed
+  verified: false
+  classification:
+    is_cvgl: true
+    is_uav_related: true
+    main_category: survey
+    relevance_score: 0.9
+    tags:
+    - survey
+    - cross-view geolocalization
+    - autonomous navigation
+    - deep learning
+    - multimodal fusion
+    datasets:
+    - University-1652
+    - SUES-200
+    - DenseUAV
+    - UAV-VisLoc
+    - UAV-GeoLoc
+    - GTA-UAV
+    - Game4Loc
+    - World-UAV
+    - Nardo-Air
+    - ALTO
+    - UAV-R2P
+    - UVL-R2P
+    - Boson-nighttime
+    - Thermal-UAV
+    possible_leaderboard: false
+    reason: This is a comprehensive survey paper on cross-view geolocalization for autonomous navigation, explicitly covering
+      UAV-related benchmarks and approaches. It is not a novel method paper, so no leaderboard contribution.
+    needs_review: false
+    minimax_main_category: survey
+  summary:
+    summary_en: Cross-view geolocalization estimates the geographic position of a query image by retrieving matching reference
+      imagery captured from substantially different perspectives, such as ground-to-aerial or ground-to-satellite views. This
+      problem supports autonomous navigation, robotics, and disaster response but is complicated by large viewpoint changes,
+      environmental variation, adverse imaging conditions, and limited annotations. The survey connects classical handcrafted
+      pipelines with modern deep-learning architectures, feature enhancement, and multimodal fusion methods. It organizes
+      model designs, evaluates methods on established benchmarks, and consolidates lessons from recent comparative studies.
+      The datasets covered include University-1652, SUES-200, DenseUAV, UAV-VisLoc, UAV-GeoLoc, GTA-UAV, Game4Loc, World-UAV,
+      Nardo-Air, ALTO, UAV-R2P, UVL-R2P, Boson-nightnight, and Thermal-UAV. The paper identifies continuing gaps in unseen-domain
+      generalization, robustness, and real-time scalability, and recommends future research toward reliable, efficient localization
+      for robotic platforms. Because no explicit result table or paper-specific numerical evidence is supplied, the survey
+      does not provide any extractable leaderboard-ready results here.
+    main_category: survey
+    category_confirmed: true
+    classification_reason: The abstract explicitly describes the work as a comprehensive review and survey that categorizes
+      approaches, compares benchmark performance, summarizes challenges, and proposes research directions rather than introducing
+      a single evaluated localization system.
+    benchmarks:
+    - University-1652
+    - SUES-200
+    - DenseUAV
+    - UAV-VisLoc
+    - UAV-GeoLoc
+    - GTA-UAV
+    - Game4Loc
+    - World-UAV
+    - Nardo-Air
+    - ALTO
+    - UAV-R2P
+    - UVL-R2P
+    - Boson-nighttime
+    - Thermal-UAV
+    main_modules:
+    - Classical handcrafted cross-view localization pipelines
+    - Deep image-retrieval architectures
+    - Deep feature-enhancement methods
+    - Ground-to-aerial and ground-to-satellite matching
+    - Multimodal fusion strategies
+    - Benchmark-based method comparison
+    - Generalization and adverse-condition robustness analysis
+    - Real-time scalability assessment
+    reported_results:
+    - The survey states that it compares model performance on widely used benchmarks and draws insights from recent evaluations.
+    - Persistent challenges include generalization to unseen domains, robustness to adverse conditions, and scalability to
+      real-time applications.
+    - No explicit numerical results, result tables, or flagship-method values are available in the provided evidence.
+    leaderboard_metrics: []
+    table_evidence_notes: No full-paper tables or table-like result evidence were provided. The abstract mentions benchmark
+      comparisons but supplies no dataset-metric-method-value combinations, so no leaderboard rows can be extracted or verified.
+    code_url: null
+    needs_review: true
+  automation:
+    last_processed_date: '2026-12-14'
